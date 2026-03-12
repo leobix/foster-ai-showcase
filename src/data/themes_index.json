@@ -1,0 +1,1038 @@
+{
+  "abhisek-chowdhury": {
+    "name": "Abhisek Chowdhury",
+    "project": "Campus",
+    "themes": [
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "3D reconstruction",
+      "computer vision",
+      "campus",
+      "spatial computing",
+      "AI"
+    ]
+  },
+  "ahmad-ghabboun": {
+    "name": "Ahmad Ghabboun",
+    "project": "Synaps",
+    "themes": [
+      "AI & Machine Learning",
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "project management",
+      "quality assurance",
+      "QA",
+      "automation",
+      "AI agent"
+    ]
+  },
+  "akanksha-singh": {
+    "name": "Akanksha Singh",
+    "project": "WanderVault",
+    "themes": [
+      "Travel & Trip Planning",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "travel",
+      "memory",
+      "organization",
+      "trips",
+      "personal"
+    ]
+  },
+  "alex-salcedo": {
+    "name": "Alex Salcedo",
+    "project": "BreachRadar",
+    "themes": [
+      "Security & Cybersecurity"
+    ],
+    "keywords": [
+      "cybersecurity",
+      "breach detection",
+      "security",
+      "monitoring",
+      "alerts"
+    ]
+  },
+  "alice-eom": {
+    "name": "Alice Eom",
+    "project": "Job Unicorn",
+    "themes": [
+      "Career & Job Search"
+    ],
+    "keywords": [
+      "job search",
+      "career",
+      "recruiting",
+      "AI matching",
+      "employment"
+    ]
+  },
+  "alisha-singh": {
+    "name": "Alisha Singh",
+    "project": "Life is On",
+    "themes": [
+      "Security & Cybersecurity"
+    ],
+    "keywords": [
+      "IoT",
+      "dashboard",
+      "monitoring",
+      "mission control",
+      "smart systems"
+    ]
+  },
+  "alysia-tran": {
+    "name": "Alysia Tran",
+    "project": "Matcha Moments",
+    "themes": [
+      "Travel & Trip Planning",
+      "Food & Beverages"
+    ],
+    "keywords": [
+      "food",
+      "matcha",
+      "drinks",
+      "discovery",
+      "local"
+    ]
+  },
+  "amy-kitterman": {
+    "name": "Amy Kitterman",
+    "project": "Civictry",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "civic engagement",
+      "government",
+      "community",
+      "politics",
+      "local"
+    ]
+  },
+  "andy-chen": {
+    "name": "Andy Chen",
+    "project": "Aegis AI",
+    "themes": [
+      "AI & Machine Learning",
+      "Security & Cybersecurity"
+    ],
+    "keywords": [
+      "security",
+      "defense",
+      "AI assistant",
+      "intelligence",
+      "threat analysis"
+    ]
+  },
+  "ann-yommalath": {
+    "name": "Ann Yommalath",
+    "project": "RedPaw",
+    "themes": [
+      "Health & Wellness",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "pets",
+      "animal care",
+      "wellness",
+      "veterinary",
+      "AI companion"
+    ]
+  },
+  "antonyo-west": {
+    "name": "Antonyo West",
+    "project": "Scam Detective",
+    "themes": [
+      "Security & Cybersecurity",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "fraud detection",
+      "scam",
+      "consumer protection",
+      "security",
+      "analysis"
+    ]
+  },
+  "anushka-chougule": {
+    "name": "Anushka Chougule",
+    "project": "Pathwise",
+    "themes": [
+      "Education & Learning",
+      "Career & Job Search"
+    ],
+    "keywords": [
+      "career development",
+      "mentoring",
+      "professional growth",
+      "AI advisor",
+      "education"
+    ]
+  },
+  "aria-wang": {
+    "name": "Aria Wang",
+    "project": "StyleSense",
+    "themes": [
+      "AI & Machine Learning",
+      "Fashion & Style"
+    ],
+    "keywords": [
+      "fashion",
+      "styling",
+      "outfit",
+      "AI agent",
+      "personalization"
+    ]
+  },
+  "ashish-dubey": {
+    "name": "Ashish Dubey",
+    "project": "Vortex Eye",
+    "themes": [
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "navigation",
+      "routing",
+      "maps",
+      "transportation",
+      "AI"
+    ]
+  },
+  "baige-chen": {
+    "name": "Baige Chen",
+    "project": "SipSense",
+    "themes": [
+      "Travel & Trip Planning",
+      "Food & Beverages"
+    ],
+    "keywords": [
+      "coffee",
+      "beverages",
+      "recipes",
+      "discovery",
+      "food"
+    ]
+  },
+  "burlyn-birkemeier": {
+    "name": "Burlyn Birkemeier",
+    "project": "PetReunite",
+    "themes": [
+      "Social Impact & Community",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "pets",
+      "lost and found",
+      "AI matching",
+      "community",
+      "animal welfare"
+    ]
+  },
+  "casey-shelton": {
+    "name": "Casey Shelton",
+    "project": "RoamrX",
+    "themes": [
+      "Travel & Trip Planning",
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "travel",
+      "exploration",
+      "trip planning",
+      "discovery",
+      "AI"
+    ]
+  },
+  "chase-macarthur-blackwell-robertson": {
+    "name": "Chase Macarthur Blackwell-Robertson",
+    "project": "LitList",
+    "themes": [
+      "Travel & Trip Planning",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "books",
+      "reading",
+      "literature",
+      "discovery",
+      "recommendations"
+    ]
+  },
+  "daksha-pareek": {
+    "name": "Daksha Pareek",
+    "project": "TPM Co-Pilot",
+    "themes": [
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "program management",
+      "TPM",
+      "charter",
+      "automation",
+      "project planning"
+    ]
+  },
+  "dan-blevins": {
+    "name": "Dan Blevins",
+    "project": "SoloStackRE",
+    "themes": [
+      "Finance & Investment",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "real estate",
+      "investment",
+      "analysis",
+      "finance",
+      "solo investor"
+    ]
+  },
+  "eddie-hurtado": {
+    "name": "Eddie Hurtado",
+    "project": "Social Arcade",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "social media",
+      "gamification",
+      "content creation",
+      "engagement",
+      "community"
+    ]
+  },
+  "enpu-you": {
+    "name": "Enpu You",
+    "project": "sed.i",
+    "themes": [
+      "Productivity & Project Management",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "reading",
+      "bookmarking",
+      "content curation",
+      "productivity",
+      "save for later"
+    ]
+  },
+  "farooq-ahmed": {
+    "name": "Farooq Ahmed",
+    "project": "HR-DSS",
+    "themes": [],
+    "keywords": [
+      "HR",
+      "human resources",
+      "policy",
+      "decision support",
+      "compliance"
+    ]
+  },
+  "flala-zhang": {
+    "name": "Flala Zhang",
+    "project": "MuMu",
+    "themes": [
+      "Travel & Trip Planning"
+    ],
+    "keywords": [
+      "museums",
+      "culture",
+      "trip planning",
+      "discovery",
+      "arts"
+    ]
+  },
+  "graeme-ampeire": {
+    "name": "Graeme Ampeire",
+    "project": "LMMC Smart Clinic Assistant",
+    "themes": [
+      "Health & Wellness",
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "healthcare",
+      "clinic",
+      "medical",
+      "patient care",
+      "AI assistant"
+    ]
+  },
+  "hannah-renee-hoffmaster": {
+    "name": "Hannah Renee Hoffmaster",
+    "project": "GiveWiZe",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "charity",
+      "donations",
+      "nonprofit",
+      "philanthropy",
+      "social impact"
+    ]
+  },
+  "hardik-sharma": {
+    "name": "Hardik Sharma",
+    "project": "AI Portfolio Avatar",
+    "themes": [
+      "AI & Machine Learning",
+      "Career & Job Search"
+    ],
+    "keywords": [
+      "portfolio",
+      "career",
+      "personal branding",
+      "showcase",
+      "AI"
+    ]
+  },
+  "james-kaminju": {
+    "name": "James Kaminju",
+    "project": "OpenCHS AI Assistant",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "child protection",
+      "helplines",
+      "documentation",
+      "GBV",
+      "social services"
+    ]
+  },
+  "jessica-suga": {
+    "name": "Jessica Suga",
+    "project": "ShelfGuide",
+    "themes": [
+      "AI & Machine Learning",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "books",
+      "reading",
+      "recommendations",
+      "AI copilot",
+      "literature"
+    ]
+  },
+  "jiayi-liu": {
+    "name": "Jiayi Liu",
+    "project": "ClubScout AI",
+    "themes": [
+      "Travel & Trip Planning"
+    ],
+    "keywords": [
+      "clubs",
+      "university",
+      "student life",
+      "discovery",
+      "matching"
+    ]
+  },
+  "jingying-deng": {
+    "name": "Jingying Deng",
+    "project": "Jewelry Trend",
+    "themes": [
+      "Fashion & Style",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "jewelry",
+      "fashion",
+      "trends",
+      "forecasting",
+      "style"
+    ]
+  },
+  "joanne-shao": {
+    "name": "Joanne Shao",
+    "project": "TripMint",
+    "themes": [
+      "Travel & Trip Planning",
+      "Finance & Investment"
+    ],
+    "keywords": [
+      "travel",
+      "credit cards",
+      "rewards",
+      "trip planning",
+      "finance"
+    ]
+  },
+  "joel-bailin": {
+    "name": "Joel Bailin",
+    "project": "CutConsult AI",
+    "themes": [
+      "Fashion & Style"
+    ],
+    "keywords": [
+      "hairstyling",
+      "grooming",
+      "beauty",
+      "consulting",
+      "personalization"
+    ]
+  },
+  "lj-reiter": {
+    "name": "LJ Reiter",
+    "project": "Encore AI",
+    "themes": [
+      "Travel & Trip Planning",
+      "Entertainment & Sports"
+    ],
+    "keywords": [
+      "broadway",
+      "theater",
+      "entertainment",
+      "trip planning",
+      "NYC"
+    ]
+  },
+  "li-huai": {
+    "name": "Li Huai",
+    "project": "SimplyCook",
+    "themes": [
+      "Food & Beverages",
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "cooking",
+      "recipes",
+      "food",
+      "meal planning",
+      "AI assistant"
+    ]
+  },
+  "malvika-sanghvi": {
+    "name": "Malvika Sanghvi",
+    "project": "SkinSkore AI",
+    "themes": [
+      "Health & Wellness",
+      "Fashion & Style"
+    ],
+    "keywords": [
+      "skincare",
+      "beauty",
+      "dermatology",
+      "health",
+      "personalization"
+    ]
+  },
+  "manaswee-sukhatankar": {
+    "name": "Manaswee Sukhatankar",
+    "project": "AI Project Planner",
+    "themes": [
+      "AI & Machine Learning",
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "project management",
+      "planning",
+      "tasks",
+      "productivity",
+      "AI"
+    ]
+  },
+  "martin-guan": {
+    "name": "Martin Guan",
+    "project": "Home Barista",
+    "themes": [
+      "Food & Beverages"
+    ],
+    "keywords": [
+      "coffee",
+      "brewing",
+      "home barista",
+      "recipes",
+      "food"
+    ]
+  },
+  "minseok-choi": {
+    "name": "Minseok Choi",
+    "project": "Golf Trip Advisor",
+    "themes": [
+      "Travel & Trip Planning",
+      "Entertainment & Sports"
+    ],
+    "keywords": [
+      "golf",
+      "sports",
+      "travel",
+      "trip planning",
+      "recreation"
+    ]
+  },
+  "miranda-sarah-grato": {
+    "name": "Miranda Sarah Grato",
+    "project": "Agent-Train",
+    "themes": [
+      "AI & Machine Learning",
+      "Software Engineering"
+    ],
+    "keywords": [
+      "AI training",
+      "agent development",
+      "machine learning",
+      "evaluation",
+      "framework"
+    ]
+  },
+  "mubina-raza": {
+    "name": "Mubina Raza",
+    "project": "Attune AI",
+    "themes": [
+      "Health & Wellness",
+      "Personal & Lifestyle"
+    ],
+    "keywords": [
+      "emotional intelligence",
+      "communication",
+      "relationships",
+      "wellness",
+      "self-improvement"
+    ]
+  },
+  "nathan-fitzgerald": {
+    "name": "Nathan Fitzgerald",
+    "project": "histaTrack",
+    "themes": [
+      "Health & Wellness"
+    ],
+    "keywords": [
+      "health",
+      "diet",
+      "histamine",
+      "food intolerance",
+      "tracking"
+    ]
+  },
+  "nazim-zerrouki": {
+    "name": "Nazim Zerrouki",
+    "project": "JoraFlow 2",
+    "themes": [
+      "Career & Job Search",
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "job tracking",
+      "automation",
+      "serverless",
+      "career",
+      "applications"
+    ]
+  },
+  "nicholas-ray-german": {
+    "name": "Nicholas Ray German",
+    "project": "Cafedex",
+    "themes": [
+      "Travel & Trip Planning",
+      "Food & Beverages"
+    ],
+    "keywords": [
+      "coffee",
+      "cafe",
+      "discovery",
+      "directory",
+      "local"
+    ]
+  },
+  "norah-alomaim": {
+    "name": "Norah Alomaim",
+    "project": "SA'AI",
+    "themes": [
+      "Finance & Investment",
+      "AI & Machine Learning",
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "auditing",
+      "compliance",
+      "finance",
+      "automation",
+      "AI"
+    ]
+  },
+  "osman-mahmud": {
+    "name": "Osman Mahmud",
+    "project": "AI Access Navigator",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "accessibility",
+      "disability",
+      "navigation",
+      "resources",
+      "inclusion"
+    ]
+  },
+  "parul-sachdev": {
+    "name": "Parul Sachdev",
+    "project": "AI Targeted Outreach",
+    "themes": [
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "outreach",
+      "marketing",
+      "campaigns",
+      "personalization",
+      "automation"
+    ]
+  },
+  "prajakta-kurulkar": {
+    "name": "Prajakta Kurulkar",
+    "project": "ClearAid",
+    "themes": [
+      "Social Impact & Community"
+    ],
+    "keywords": [
+      "charity",
+      "transparency",
+      "aid",
+      "donations",
+      "social impact"
+    ]
+  },
+  "priyanka-patil": {
+    "name": "Priyanka Patil",
+    "project": "Technical Debt Negotiator",
+    "themes": [
+      "Finance & Investment",
+      "Software Engineering"
+    ],
+    "keywords": [
+      "technical debt",
+      "engineering",
+      "software",
+      "cost analysis",
+      "decision making"
+    ]
+  },
+  "rachel-lorentson": {
+    "name": "Rachel Lorentson",
+    "project": "TrashTalk",
+    "themes": [
+      "Environment & Sustainability"
+    ],
+    "keywords": [
+      "sustainability",
+      "recycling",
+      "waste management",
+      "environment",
+      "green tech"
+    ]
+  },
+  "rithvik-ravi": {
+    "name": "Rithvik Ravi",
+    "project": "FPL CoPilot",
+    "themes": [
+      "Entertainment & Sports",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "fantasy sports",
+      "soccer",
+      "premier league",
+      "analytics",
+      "strategy"
+    ]
+  },
+  "rob-coslick": {
+    "name": "Rob Coslick",
+    "project": "Decision Control Tower",
+    "themes": [
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "decision making",
+      "dashboard",
+      "strategy",
+      "analytics",
+      "business intelligence"
+    ]
+  },
+  "sandrine-lepesqueux": {
+    "name": "Sandrine Lepesqueux",
+    "project": "Cognitra",
+    "themes": [
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "market intelligence",
+      "research",
+      "analysis",
+      "governance",
+      "business"
+    ]
+  },
+  "shin-tran": {
+    "name": "Shin Tran",
+    "project": "S&P 500 Earnings Terminal",
+    "themes": [
+      "Finance & Investment"
+    ],
+    "keywords": [
+      "finance",
+      "stocks",
+      "earnings",
+      "S&P 500",
+      "investment analysis"
+    ]
+  },
+  "shraddha-mahangare": {
+    "name": "Shraddha Mahangare",
+    "project": "GRAPE",
+    "themes": [
+      "AI & Machine Learning",
+      "Productivity & Project Management",
+      "Software Engineering"
+    ],
+    "keywords": [
+      "chatbot evaluation",
+      "multi-agent",
+      "testing",
+      "QA",
+      "AI evaluation"
+    ]
+  },
+  "soumya-thareja": {
+    "name": "Soumya Thareja",
+    "project": "OptiMeal",
+    "themes": [
+      "Health & Wellness",
+      "Food & Beverages",
+      "Finance & Investment"
+    ],
+    "keywords": [
+      "meal planning",
+      "budget",
+      "food",
+      "international students",
+      "nutrition"
+    ]
+  },
+  "sraddha-chakraborty": {
+    "name": "Sraddha Chakraborty",
+    "project": "LumenTrip",
+    "themes": [
+      "Travel & Trip Planning",
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "travel",
+      "trip planning",
+      "itinerary",
+      "AI",
+      "discovery"
+    ]
+  },
+  "swati-choudhury": {
+    "name": "Swati Choudhury",
+    "project": "WayVion",
+    "themes": [
+      "Education & Learning"
+    ],
+    "keywords": [
+      "education",
+      "learning",
+      "personalization",
+      "adaptive",
+      "tutoring"
+    ]
+  },
+  "taashi-manyanga": {
+    "name": "Taashi Manyanga",
+    "project": "Debate Juice",
+    "themes": [
+      "Entertainment & Sports",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "sports analytics",
+      "debate",
+      "data analysis",
+      "evidence-based",
+      "insights"
+    ]
+  },
+  "taliah-farrukh": {
+    "name": "Taliah Farrukh",
+    "project": "Eishaf",
+    "themes": [
+      "Fashion & Style"
+    ],
+    "keywords": [
+      "fashion",
+      "styling",
+      "AI stylist",
+      "personalization",
+      "wardrobe"
+    ]
+  },
+  "tanima-shrivastava": {
+    "name": "Tanima Shrivastava",
+    "project": "CustomHelp",
+    "themes": [
+      "AI & Machine Learning",
+      "Productivity & Project Management"
+    ],
+    "keywords": [
+      "customer support",
+      "help desk",
+      "automation",
+      "service",
+      "AI"
+    ]
+  },
+  "tiffany-nakamitsu": {
+    "name": "Tiffany Nakamitsu",
+    "project": "UrgentNow",
+    "themes": [
+      "Health & Wellness"
+    ],
+    "keywords": [
+      "healthcare",
+      "urgent care",
+      "location",
+      "wait times",
+      "medical"
+    ]
+  },
+  "vinayak-malhotra": {
+    "name": "Vinayak Malhotra",
+    "project": "Vinsight",
+    "themes": [
+      "Finance & Investment",
+      "AI & Machine Learning",
+      "Software Engineering",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "finance",
+      "analysis",
+      "open source",
+      "agentic AI",
+      "investment"
+    ]
+  },
+  "vishwa-nethigunta": {
+    "name": "Vishwa Nethigunta",
+    "project": "BabyBite",
+    "themes": [
+      "Health & Wellness",
+      "Food & Beverages"
+    ],
+    "keywords": [
+      "baby food",
+      "nutrition",
+      "parenting",
+      "health",
+      "infant care"
+    ]
+  },
+  "xueying-wang": {
+    "name": "Xueying Wang",
+    "project": "Material Scout",
+    "themes": [
+      "Travel & Trip Planning",
+      "AI & Machine Learning",
+      "Software Engineering",
+      "Data & Analytics"
+    ],
+    "keywords": [
+      "materials science",
+      "research",
+      "discovery",
+      "engineering",
+      "AI"
+    ]
+  },
+  "yinglin-zhen": {
+    "name": "Yinglin Zhen",
+    "project": "Hiking Planner",
+    "themes": [],
+    "keywords": [
+      "hiking",
+      "outdoors",
+      "trails",
+      "Seattle",
+      "nature"
+    ]
+  },
+  "yosup-cho": {
+    "name": "Yosup Cho",
+    "project": "Synapse",
+    "themes": [
+      "AI & Machine Learning",
+      "Education & Learning"
+    ],
+    "keywords": [
+      "education",
+      "studying",
+      "learning",
+      "knowledge",
+      "AI tool"
+    ]
+  },
+  "yousef-alsadhan": {
+    "name": "Yousef AlSadhan",
+    "project": "Roamly",
+    "themes": [
+      "Travel & Trip Planning",
+      "AI & Machine Learning"
+    ],
+    "keywords": [
+      "travel",
+      "trip planning",
+      "personalization",
+      "itinerary",
+      "AI"
+    ]
+  },
+  "yuvasri-govindasamy": {
+    "name": "Yuvasri Govindasamy",
+    "project": "Nexus Sentinel",
+    "themes": [
+      "Security & Cybersecurity"
+    ],
+    "keywords": [
+      "cybersecurity",
+      "network",
+      "monitoring",
+      "threat detection",
+      "sentinel"
+    ]
+  },
+  "zachary-schroeder": {
+    "name": "Zachary Schroeder",
+    "project": "TeamForge",
+    "themes": [
+      "Entertainment & Sports"
+    ],
+    "keywords": [
+      "Pokemon",
+      "gaming",
+      "team building",
+      "strategy",
+      "entertainment"
+    ]
+  },
+  "mario-ge": {
+    "name": "mario ge",
+    "project": "BuilderPCAI",
+    "themes": [],
+    "keywords": [
+      "PC building",
+      "hardware",
+      "computers",
+      "configuration",
+      "tech"
+    ]
+  }
+}

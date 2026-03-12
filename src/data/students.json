@@ -1,0 +1,3475 @@
+[
+  {
+    "slug": "abhisek-chowdhury",
+    "name": "Abhisek Chowdhury",
+    "section": "A",
+    "projectTitle": "Campus: AI-Assisted Open-World Reconstruction of IIEST Shibpur",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://campus-open-world.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/1iuztqZTSL3SPT_OuAenXqvDpepZ-8LdO?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Campus",
+    "tagline": "AI-assisted open-world 3D reconstruction of a university campus",
+    "keywords": [
+      "3D reconstruction",
+      "computer vision",
+      "campus",
+      "spatial computing",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://university-used-tires.lovable.app/",
+    "hw1Tagline": "University Used Tires — Nonprofit tire shop in U-District, Seattle",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/abhisek_chowdhury.jpg",
+    "hw1SafeName": "abhisek_chowdhury",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/abhisek_chowdhury.jpg"
+  },
+  {
+    "slug": "ahmad-ghabboun",
+    "name": "Ahmad Ghabboun",
+    "section": "B",
+    "projectTitle": "Synaps: Project Quality Assurance Intelligence",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://www.loom.com/share/eaee8340b5a24f0e826784458ca92ee9",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Synaps",
+    "tagline": "AI-powered project quality assurance and intelligence platform",
+    "keywords": [
+      "project management",
+      "quality assurance",
+      "QA",
+      "automation",
+      "AI agent"
+    ],
+    "hw1WebsiteUrl": "https://diwancoffeehouse.lovable.app",
+    "hw1Tagline": "Diwan Coffee House",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/ahmad_ghabboun.jpg",
+    "hw1SafeName": "ahmad_ghabboun"
+  },
+  {
+    "slug": "akanksha-singh",
+    "name": "Akanksha Singh",
+    "section": "B",
+    "projectTitle": "WanderVault",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://washington.zoom.us/rec/share/BJPyAZ7mSePOsnUdD9NcDGqZeVOeau1goba4MtQUlJ3k5M-9t8lMzBGSF2jZSvem.fzDUum_e7LhC0vRH?startTime=1771744538000",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "WanderVault",
+    "tagline": "Smart travel memory vault for organizing and reliving your journeys",
+    "keywords": [
+      "travel",
+      "memory",
+      "organization",
+      "trips",
+      "personal"
+    ],
+    "hw1WebsiteUrl": "https://meghaagarwal.lovable.app",
+    "hw1Tagline": "Megha Agarwal — Personal portfolio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/akanksha_singh.jpg",
+    "hw1SafeName": "akanksha_singh"
+  },
+  {
+    "slug": "alex-salcedo",
+    "name": "Alex Salcedo",
+    "section": "A",
+    "projectTitle": "BreachRadar",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://breachradar.lovable.app/",
+    "demoRecordingUrl": "https://www.loom.com/share/3178561590214d70b16613933692606a",
+    "technicalReports": [
+      {
+        "filename": "salcedoalex_4568906_145887924_BreachRadar_ A Data Breach Monitoring and Awareness Platform (1).pdf",
+        "displayName": "BreachRadar  A Data Breach Monitoring and Awareness Platform (1)",
+        "url": "/docs/reports/alex-salcedo_salcedoalex-4568906-145887924-breachradar--a-data-breach-mon.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "BreachRadar",
+    "tagline": "Real-time breach detection and cybersecurity monitoring tool",
+    "keywords": [
+      "cybersecurity",
+      "breach detection",
+      "security",
+      "monitoring",
+      "alerts"
+    ],
+    "hw1WebsiteUrl": "https://tristan-hoyle-real-estate.lovable.app/",
+    "hw1Tagline": "Tristan Hoyle Real Estate — Seattle developer-realtor",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/alex_salcedo.jpg",
+    "hw1SafeName": "alex_salcedo",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/alex_salcedo.jpg"
+  },
+  {
+    "slug": "alice-eom",
+    "name": "Alice Eom",
+    "section": "A",
+    "projectTitle": "Job Unicorn",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://jobpilot-pi.vercel.app/",
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/1OW0YZwhsN6pGFu4HVHoIoBIlhBd-wzyU?usp=drive_link",
+    "technicalReports": [
+      {
+        "filename": "eomalice_4577270_145832091_MSIS 549) Technical Report_Alice Eom.pdf",
+        "displayName": "MSIS 549) Technical Report Alice Eom",
+        "url": "/docs/reports/alice-eom_eomalice-4577270-145832091-msis-549--technical-report-alice-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "eom_alice4577270_question_38594633_145828969_MSIS 549 HW2) Job Unicorn Tutorial_Alice Eom.pdf",
+        "displayName": "MSIS 549 HW2) Job Unicorn Tutorial Alice Eom",
+        "url": "/docs/hw2/alice-eom_eom-alice4577270-question-38594633-145828969-msis-549-hw2--j.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Job Unicorn",
+      "tagline": "Automates job search by filtering email alerts, scoring fits, and organizing opportunities into Notion",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": true,
+      "integrations": [
+        "Gmail",
+        "Notion",
+        "GitHub",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "job-search",
+        "career",
+        "email-management",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "Job Unicorn",
+    "tagline": "AI-powered job search copilot for smarter career matches",
+    "keywords": [
+      "job search",
+      "career",
+      "recruiting",
+      "AI matching",
+      "employment"
+    ],
+    "hw1WebsiteUrl": "https://about-motemote.lovable.app",
+    "hw1Tagline": "Motemote — Korean self-improvement and goal achievement startup",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/alice_eom.jpg",
+    "hw1SafeName": "alice_eom",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/alice_eom.jpg"
+  },
+  {
+    "slug": "alisha-singh",
+    "name": "Alisha Singh",
+    "section": "A",
+    "projectTitle": "Life is On- Mission Control dashboard",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://mission-control-dashboard-alpha.vercel.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1YrGar2zTTRsvWdsntfWtuML3da-e5OVu/view?usp=drive_link",
+    "technicalReports": [
+      {
+        "filename": "singhalisha_4571342_145820861_Mission Control Technical Report_SINGH-1.pdf",
+        "displayName": "Mission Control Technical Report SINGH-1",
+        "url": "/docs/reports/alisha-singh_singhalisha-4571342-145820861-mission-control-technical-repo.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "singh_alisha4571342_question_38594633_145615093_HW2-Tutorial_singh.pdf",
+        "displayName": "HW2-Tutorial singh",
+        "url": "/docs/hw2/alisha-singh_singh-alisha4571342-question-38594633-145615093-hw2-tutorial.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Agentic Gmail Unsubscribe System",
+      "tagline": "Safely unsubscribes from marketing emails with human-in-the-loop approval and audit logging",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail"
+      ],
+      "themeTags": [
+        "email-management",
+        "productivity",
+        "security",
+        "automation"
+      ]
+    },
+    "cleanProjectName": "Life is On",
+    "tagline": "Mission control dashboard for monitoring and managing IoT systems",
+    "keywords": [
+      "IoT",
+      "dashboard",
+      "monitoring",
+      "mission control",
+      "smart systems"
+    ],
+    "hw1WebsiteUrl": "https://lotusvalleyschool.lovable.app",
+    "hw1Tagline": "Lotus Valley School — Family-run school in Gaya, Bihar",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/alisha_singh.jpg",
+    "hw1SafeName": "alisha_singh",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/alisha_singh.jpg"
+  },
+  {
+    "slug": "alysia-tran",
+    "name": "Alysia Tran",
+    "section": "B",
+    "projectTitle": "Matcha Moments",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://matchalover.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1sHSeY-B4PtF6TmZQ6Q6XX0pR94etH73y/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Matcha Moments",
+    "tagline": "Discover and share the best matcha experiences near you",
+    "keywords": [
+      "food",
+      "matcha",
+      "drinks",
+      "discovery",
+      "local"
+    ],
+    "hw1WebsiteUrl": "https://linyanesthetics.lovable.app/",
+    "hw1Tagline": "Linyan Esthetics — Beauty and skincare studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/alysia_tran.jpg",
+    "hw1SafeName": "alysia_tran",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/alysia_tran.jpg"
+  },
+  {
+    "slug": "amy-kitterman",
+    "name": "Amy Kitterman",
+    "section": "A",
+    "projectTitle": "Unsure what to put here, but assuming the project title is the name of my application, which is called Civictry.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://civictry.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1IzlhMYe1t6o2Sg8CGykqbUUePt4L7Swc/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "kittermanamy_4548471_145884584_MSIS_549_Gold_Civictry_Technical_Report_Amy_Kitterman.pdf",
+        "displayName": "MSIS 549 Gold Civictry Technical Report Amy Kitterman",
+        "url": "/docs/reports/amy-kitterman_kittermanamy-4548471-145884584-msis-549-gold-civictry-techni.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "Civictry",
+    "tagline": "Civic engagement platform connecting citizens with local government",
+    "keywords": [
+      "civic engagement",
+      "government",
+      "community",
+      "politics",
+      "local"
+    ],
+    "hw1WebsiteUrl": "https://msis-kozakirkland.lovable.app/",
+    "hw1Tagline": "Koza Cafe — Turkish and Mediterranean market",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/amy_kitterman.jpg",
+    "hw1SafeName": "amy_kitterman",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/amy_kitterman.jpg"
+  },
+  {
+    "slug": "andy-chen",
+    "name": "Andy Chen",
+    "section": "B",
+    "projectTitle": "Aegis AI",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1qhoUihrjrR8gBxNjUWIEBYrJ7v7Z1pcr/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "chenandy_4569108_146230895_Aegis_AI_Technical_Report.pdf",
+        "displayName": "Aegis AI Technical Report",
+        "url": "/docs/reports/andy-chen_chenandy-4569108-146230895-aegis-ai-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "chen_andy4569108_question_38594639_146156344_MSIS549_HW2_SyncWise_AndyACChen.pdf",
+        "displayName": "MSIS549 HW2 SyncWise AndyACChen",
+        "url": "/docs/hw2/andy-chen_chen-andy4569108-question-38594639-146156344-msis549-hw2-syn.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "SyncWise",
+      "tagline": "WhatsApp bot that answers project coordination questions by querying Notion task database",
+      "techStack": "n8n Workflow",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [
+        "Notion",
+        "WhatsApp"
+      ],
+      "themeTags": [
+        "project-management",
+        "productivity",
+        "collaboration",
+        "automation"
+      ]
+    },
+    "cleanProjectName": "Aegis AI",
+    "tagline": "AI-powered security and defense intelligence assistant",
+    "keywords": [
+      "security",
+      "defense",
+      "AI assistant",
+      "intelligence",
+      "threat analysis"
+    ],
+    "hw1WebsiteUrl": "https://phocificstandardtime.lovable.app",
+    "hw1Tagline": "Phocific Standard Time — Pho restaurant",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/andy_chen.jpg",
+    "hw1SafeName": "andy_chen"
+  },
+  {
+    "slug": "ann-yommalath",
+    "name": "Ann Yommalath",
+    "section": "B",
+    "projectTitle": "RedPaw",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/annyommalath-blip/redpaw.git",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1akHsgIRVPs1WOiXrQjzno5M8k5zuu2fd/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "RedPaw",
+    "tagline": "AI-powered pet care and wellness companion",
+    "keywords": [
+      "pets",
+      "animal care",
+      "wellness",
+      "veterinary",
+      "AI companion"
+    ],
+    "hw1WebsiteUrl": "https://vjvimport-export.lovable.app",
+    "hw1Tagline": "VJV Import-Export — Import/export business",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/ann_yommalath.jpg",
+    "hw1SafeName": "ann_yommalath"
+  },
+  {
+    "slug": "antonyo-west",
+    "name": "Antonyo West",
+    "section": "A",
+    "projectTitle": "Scam Detective",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://isthisascam.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1W-53-yF1phaMkg1aMQzSTn0BEancHGzt/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "westantonyo_4553363_145792365_549 Technical Report.pdf",
+        "displayName": "549 Technical Report",
+        "url": "/docs/reports/antonyo-west_westantonyo-4553363-145792365-549-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "Scam Detective",
+    "tagline": "AI tool to detect and analyze potential scams and fraud",
+    "keywords": [
+      "fraud detection",
+      "scam",
+      "consumer protection",
+      "security",
+      "analysis"
+    ],
+    "hw1WebsiteUrl": "https://sandacleaners.lovable.app/",
+    "hw1Tagline": "Sanda Cleaners — Family-owned dry cleaners in Mill Creek, WA",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/antonyo_west.jpg",
+    "hw1SafeName": "antonyo_west",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/antonyo_west.jpg"
+  },
+  {
+    "slug": "anushka-chougule",
+    "name": "Anushka Chougule",
+    "section": "B",
+    "projectTitle": "Project Title: Pathwise",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://pathwiser-ai.lovable.app/auth",
+    "demoRecordingUrl": "https://youtu.be/cPWkLyS5p1I",
+    "technicalReports": [
+      {
+        "filename": "chouguleanushka_4364984_146232742_PathWise_ Techinal Report.pdf",
+        "displayName": "PathWise  Techinal Report",
+        "url": "/docs/reports/anushka-chougule_chouguleanushka-4364984-146232742-pathwise--techinal-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "chougule_anushka4364984_question_38594639_146211065_Homework 2_ Agentic AI for Real-World Tasks.pdf",
+        "displayName": "Homework 2  Agentic AI for Real-World Tasks",
+        "url": "/docs/hw2/anushka-chougule_chougule-anushka4364984-question-38594639-146211065-homework.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "AI-Powered Cover Letter Assistant",
+      "tagline": "Generates personalized cover letters in 60 seconds via web research and resume alignment",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Claude Sonnet",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail",
+        "Tavily"
+      ],
+      "themeTags": [
+        "job-search",
+        "career",
+        "writing",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "Pathwise",
+    "tagline": "AI-guided career pathfinding and professional development advisor",
+    "keywords": [
+      "career development",
+      "mentoring",
+      "professional growth",
+      "AI advisor",
+      "education"
+    ],
+    "hw1WebsiteUrl": "https://yeaswok.lovable.app/",
+    "hw1Tagline": "YeasWok — Asian fusion restaurant",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/anushka_chougule.jpg",
+    "hw1SafeName": "anushka_chougule",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/anushka_chougule.jpg"
+  },
+  {
+    "slug": "aria-wang",
+    "name": "Aria Wang",
+    "section": "B",
+    "projectTitle": "StyleSense: AI-Powered Outfit Decision Agent",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1Pya_V7tLNvYt0KPdwriHKg8fMLBJRGbn/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "StyleSense",
+    "tagline": "AI-powered outfit decision agent for personalized fashion advice",
+    "keywords": [
+      "fashion",
+      "styling",
+      "outfit",
+      "AI agent",
+      "personalization"
+    ],
+    "hw1WebsiteUrl": "https://welcome-beauty-hub.lovable.app",
+    "hw1Tagline": "Welcome Beauty Hub — Beauty services",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/aria_wang.jpg",
+    "hw1SafeName": "aria_wang"
+  },
+  {
+    "slug": "ashish-dubey",
+    "name": "Ashish Dubey",
+    "section": "B",
+    "projectTitle": "Vortex Eye - AI powered end to end navigation solution.",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/17EBppeBwCqpqWarpxiOgXSfAhS0wcTzl/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "dubeyashish_4567859_146230200_VortexEye_Tech_Report-2.pdf",
+        "displayName": "VortexEye Tech Report-2",
+        "url": "/docs/reports/ashish-dubey_dubeyashish-4567859-146230200-vortexeye-tech-report-2.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "dubey_ashish4567859_question_38594639_146042797_Zto1_Tutorial_Ashish.pdf",
+        "displayName": "Zto1 Tutorial Ashish",
+        "url": "/docs/hw2/ashish-dubey_dubey-ashish4567859-question-38594639-146042797-zto1-tutoria.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Zto1 (Zero to Production)",
+      "tagline": "Multi-LLM parallel analysis pipeline that creates production-ready ML technical briefings grounded in live research",
+      "techStack": "Google Opal Agent",
+      "llmUsed": "Gemini Flash, Claude, Kimi K2",
+      "usesMcp": true,
+      "integrations": [
+        "YouTube"
+      ],
+      "themeTags": [
+        "coding",
+        "education",
+        "research",
+        "data-analysis"
+      ]
+    },
+    "cleanProjectName": "Vortex Eye",
+    "tagline": "AI-powered end-to-end navigation and route optimization solution",
+    "keywords": [
+      "navigation",
+      "routing",
+      "maps",
+      "transportation",
+      "AI"
+    ]
+  },
+  {
+    "slug": "baige-chen",
+    "name": "Baige Chen",
+    "section": "A",
+    "projectTitle": "SipSense -  Find the perfect coffee. Or make it happen.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://sipsense.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/17Dpe8OMfUMWTzPag8zeG0YXSmBMv3CAE/view?usp=share_link",
+    "technicalReports": [
+      {
+        "filename": "chenbaige_4566814_145865602_SipSense Technical Report.pdf",
+        "displayName": "SipSense Technical Report",
+        "url": "/docs/reports/baige-chen_chenbaige-4566814-145865602-sipsense-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "chen_baige4566814_question_38594633_145733851_BioTech Briefing Writeup.docx",
+        "displayName": "BioTech Briefing Writeup",
+        "url": "/docs/hw2/baige-chen_chen-baige4566814-question-38594633-145733851-biotech-briefi.docx",
+        "type": "docx"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Daily Global Biotech Briefing Agent",
+      "tagline": "Automated daily biotech news pipeline aggregating 8 RSS feeds into a structured email briefing",
+      "techStack": "n8n Workflow",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "healthcare",
+        "news-aggregation",
+        "email-automation",
+        "research"
+      ]
+    },
+    "cleanProjectName": "SipSense",
+    "tagline": "Find the perfect coffee or learn to make it yourself",
+    "keywords": [
+      "coffee",
+      "beverages",
+      "recipes",
+      "discovery",
+      "food"
+    ],
+    "hw1WebsiteUrl": "https://elmaestrodeltaco.lovable.app",
+    "hw1Tagline": "El Maestro del Taco — Taco trucks in Bellevue",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/baige_chen.jpg",
+    "hw1SafeName": "baige_chen",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/baige_chen.jpg"
+  },
+  {
+    "slug": "burlyn-birkemeier",
+    "name": "Burlyn Birkemeier",
+    "section": "A",
+    "projectTitle": "PetReunite: Using AI to Reunite Lost Pets with Their Owners Faster",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1dTtIFHZuMTqDraxWLWQp0s_1s8j0IcOc/view?usp=drive_link",
+    "technicalReports": [
+      {
+        "filename": "birkemeierburlyn_1284376_145740888_Birkemeier_PetReunite_TechnicalReport.pdf",
+        "displayName": "Birkemeier PetReunite TechnicalReport",
+        "url": "/docs/reports/burlyn-birkemeier_birkemeierburlyn-1284376-145740888-birkemeier-petreunite-tec.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "PetReunite",
+    "tagline": "Using AI to reunite lost pets with their owners faster",
+    "keywords": [
+      "pets",
+      "lost and found",
+      "AI matching",
+      "community",
+      "animal welfare"
+    ],
+    "hw1WebsiteUrl": "https://norwegiannw.lovable.app/",
+    "hw1Tagline": "Norwegian Northwest — Custom furniture and casework in south Seattle",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/burlyn_birkemeier.jpg",
+    "hw1SafeName": "burlyn_birkemeier"
+  },
+  {
+    "slug": "casey-shelton",
+    "name": "Casey Shelton",
+    "section": "A",
+    "projectTitle": "RoamrX",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://docs.google.com/videos/d/15OWlWi_4CEK_R7p4KJ5Av6OBTMq6hQdkfUzZdZYCzNA/edit?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "RoamrX",
+    "tagline": "AI-powered travel exploration and trip planning companion",
+    "keywords": [
+      "travel",
+      "exploration",
+      "trip planning",
+      "discovery",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://hbistro.lovable.app",
+    "hw1Tagline": "H Bistro — Cantonese restaurant in Seattle's Chinatown-ID",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/casey_shelton.jpg",
+    "hw1SafeName": "casey_shelton"
+  },
+  {
+    "slug": "chase-macarthur-blackwell-robertson",
+    "name": "Chase Macarthur Blackwell-Robertson",
+    "section": "B",
+    "projectTitle": "LitList",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://www.loom.com/share/e637b6e87fa84573af308731f017d58f",
+    "technicalReports": [
+      {
+        "filename": "blackwellrobertsonchasemacarthur_4568901_146221457_MSIS 549 Technical Report.pdf",
+        "displayName": "MSIS 549 Technical Report",
+        "url": "/docs/reports/chase-macarthur-blackwell-robertson_blackwellrobertsonchasemacarthur-4568901-146221457-msis-549-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "blackwell-robertson_chase_macarthur4568901_question_38594639_146053037_Career Opportunity Intelligence Agent_ A Replicable Multi-Agent Workflow for Job Evaluation (1).pdf",
+        "displayName": "Career Opportunity Intelligence Agent  A Replicable Multi-Agent Workflow for Job Evaluation (1)",
+        "url": "/docs/hw2/chase-macarthur-blackwell-robertson_blackwell-robertson-chase-macarthur4568901-question-38594639.pdf",
+        "type": "pdf"
+      }
+    ],
+    "cleanProjectName": "LitList",
+    "tagline": "Curated reading list builder and book discovery tool",
+    "keywords": [
+      "books",
+      "reading",
+      "literature",
+      "discovery",
+      "recommendations"
+    ],
+    "hw1WebsiteUrl": "https://litlist-nightfall-edit.lovable.app",
+    "hw1Tagline": "LitList — Book discovery platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/chase_macarthur_blackwell-robertson.jpg",
+    "hw1SafeName": "chase_macarthur_blackwell-robertson"
+  },
+  {
+    "slug": "daksha-pareek",
+    "name": "Daksha Pareek",
+    "section": "A",
+    "projectTitle": "TPM Co-Pilot - \n\nAutonomous Program Charter Generator",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/dakshapareek/autonomous-charter",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1KZ4u4GMMN39DwIQlNnbFvl27XHOeioAP/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "pareekdaksha_4569574_145882877_TPM Co-Pilot.pdf",
+        "displayName": "TPM Co-Pilot",
+        "url": "/docs/reports/daksha-pareek_pareekdaksha-4569574-145882877-tpm-co-pilot.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "pareek_daksha4569574_question_38594633_145818003_HW-2 tutorial.pdf",
+        "displayName": "HW-2 tutorial",
+        "url": "/docs/hw2/daksha-pareek_pareek-daksha4569574-question-38594633-145818003-hw-2-tutori.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Investment Research Assistant",
+      "tagline": "Multi-agent system providing institutional-grade stock analysis from 10+ financial APIs with sentiment analysis",
+      "techStack": "Custom Python Agent",
+      "llmUsed": "GPT-4o-mini, Gemini",
+      "usesMcp": true,
+      "integrations": [
+        "Reddit"
+      ],
+      "themeTags": [
+        "finance",
+        "data-analysis",
+        "research",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "TPM Co-Pilot",
+    "tagline": "Autonomous program charter generator for technical program managers",
+    "keywords": [
+      "program management",
+      "TPM",
+      "charter",
+      "automation",
+      "project planning"
+    ],
+    "hw1WebsiteUrl": "https://housemoments-9cpyrprr.manus.space",
+    "hw1Tagline": "Ravi Pareek Photography — Professional Indian wedding photography studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/daksha_pareek.jpg",
+    "hw1SafeName": "daksha_pareek"
+  },
+  {
+    "slug": "dan-blevins",
+    "name": "Dan Blevins",
+    "section": "A",
+    "projectTitle": "SoloStackRE",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/1cc2tLsKutHeMqo1qmGh9a0SmJM2HLk8l?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "blevins_dan4570578_question_38594633_145709149_README.pdf",
+        "displayName": "README",
+        "url": "/docs/hw2/dan-blevins_blevins-dan4570578-question-38594633-145709149-readme.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Production Readiness Reviewer",
+      "tagline": "Security and production audit skill for GitHub and Lovable projects using MCP tools",
+      "techStack": "Gemini CLI Skill",
+      "llmUsed": "Gemini",
+      "usesMcp": true,
+      "integrations": [
+        "Supabase",
+        "GitHub"
+      ],
+      "themeTags": [
+        "coding",
+        "security",
+        "compliance",
+        "project-management"
+      ]
+    },
+    "cleanProjectName": "SoloStackRE",
+    "tagline": "AI-powered solo real estate investment analysis platform",
+    "keywords": [
+      "real estate",
+      "investment",
+      "analysis",
+      "finance",
+      "solo investor"
+    ],
+    "hw1WebsiteUrl": "https://danblevins-assignmentone.lovable.app/",
+    "hw1Tagline": "The Harle Group — Real estate in Bellevue, WA",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/dan_blevins.jpg",
+    "hw1SafeName": "dan_blevins"
+  },
+  {
+    "slug": "eddie-hurtado",
+    "name": "Eddie Hurtado",
+    "section": "A",
+    "projectTitle": "Social Arcade",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://socialarcade.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1mfQexhbzHYwyH8T2cul8sqlCJPnkD4oU/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "hurtadoeddie_LATE_4565913_145890860_EHurtado - Project Technical Report.pdf",
+        "displayName": "EHurtado - Project Technical Report",
+        "url": "/docs/reports/eddie-hurtado_hurtadoeddie-late-4565913-145890860-ehurtado---project-techn.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "hurtado_eddie4565913_question_38594633_145828742_EHurtado- Tutorial Writeup.pdf",
+        "displayName": "EHurtado- Tutorial Writeup",
+        "url": "/docs/hw2/eddie-hurtado_hurtado-eddie4565913-question-38594633-145828742-ehurtado--t.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Job Application Agent",
+      "tagline": "Four-skill pack generating tailored resume bullets and compliant cover letters with explicit gap handling",
+      "techStack": "OpenAI Codex CLI",
+      "llmUsed": "OpenAI Codex",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "job-search",
+        "career",
+        "writing",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "Social Arcade",
+    "tagline": "Gamified social media engagement and content creation platform",
+    "keywords": [
+      "social media",
+      "gamification",
+      "content creation",
+      "engagement",
+      "community"
+    ],
+    "hw1WebsiteUrl": "https://mayasdancecompany.lovable.app",
+    "hw1Tagline": "Maya's Dance Studio — Private dance lessons for high school and beyond",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/eddie_hurtado.jpg",
+    "hw1SafeName": "eddie_hurtado",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/eddie_hurtado.jpg"
+  },
+  {
+    "slug": "enpu-you",
+    "name": "Enpu You",
+    "section": "A",
+    "projectTitle": "sed.i - Read-it-later app",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/enpuyou/content-queue",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1YLAtlz7b_RxggEqlW6vxFtSXvzhYUeVZ/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "youenpu_4573074_145888222_sedi_report.pdf",
+        "displayName": "sedi report",
+        "url": "/docs/reports/enpu-you_youenpu-4573074-145888222-sedi-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "sed.i",
+    "tagline": "Intelligent read-it-later app for curated content consumption",
+    "keywords": [
+      "reading",
+      "bookmarking",
+      "content curation",
+      "productivity",
+      "save for later"
+    ],
+    "hw1WebsiteUrl": "https://hc-packaging.lovable.app/",
+    "hw1Tagline": "HC Packaging — B2B packaging manufacturer based in China",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/enpu_you.jpg",
+    "hw1SafeName": "enpu_you"
+  },
+  {
+    "slug": "ethan-hutton",
+    "name": "Ethan Hutton",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://msis-hydrological-data-redesign.lovable.app/",
+    "hw1Tagline": "Hydrological Data Redesign — Water data dashboard",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/ethan_hutton.jpg",
+    "hw1SafeName": "ethan_hutton"
+  },
+  {
+    "slug": "fardeen-meeran",
+    "name": "Fardeen Meeran",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://celebrated-blini-773a64.netlify.app/",
+    "hw1Tagline": "Creative web project",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/fardeen_meeran.jpg",
+    "hw1SafeName": "fardeen_meeran"
+  },
+  {
+    "slug": "farooq-ahmed",
+    "name": "Farooq Ahmed",
+    "section": "A",
+    "projectTitle": "Policy-Grounded AI for HR Decision Support (HR-DSS)",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://hr-dss.lovable.app",
+    "demoRecordingUrl": "https://www.youtube.com/watch?v=2FvsTj7hyCI",
+    "technicalReports": [
+      {
+        "filename": "ahmedfarooq_LATE_4578655_145890669_HR_DSS_Full_Guide.pdf",
+        "displayName": "HR DSS Full Guide",
+        "url": "/docs/reports/farooq-ahmed_ahmedfarooq-late-4578655-145890669-hr-dss-full-guide.pdf",
+        "type": "pdf"
+      },
+      {
+        "filename": "ahmedfarooq_LATE_4578655_145890667_HR-DSS Technical Report.pdf",
+        "displayName": "HR-DSS Technical Report",
+        "url": "/docs/reports/farooq-ahmed_ahmedfarooq-late-4578655-145890667-hr-dss-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "ahmed_farooq4578655_question_38594633_145767886_Workplace Misconduct Case Analysis and Response Framework.pdf",
+        "displayName": "Workplace Misconduct Case Analysis and Response Framework",
+        "url": "/docs/hw2/farooq-ahmed_ahmed-farooq4578655-question-38594633-145767886-workplace-mi.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Workplace Misconduct Evaluation Agent",
+      "tagline": "Modular skills pack for structured, auditable misconduct case analysis with deterministic severity scoring",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "compliance",
+        "legal",
+        "research",
+        "project-management"
+      ]
+    },
+    "cleanProjectName": "HR-DSS",
+    "tagline": "Policy-grounded AI for human resources decision support",
+    "keywords": [
+      "HR",
+      "human resources",
+      "policy",
+      "decision support",
+      "compliance"
+    ],
+    "hw1WebsiteUrl": "https://dinedecide-ai.lovable.app",
+    "hw1Tagline": "DineDecide — Restaurant discovery platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/farooq_ahmed.jpg",
+    "hw1SafeName": "farooq_ahmed",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/farooq_ahmed.jpg"
+  },
+  {
+    "slug": "flala-zhang",
+    "name": "Flala Zhang",
+    "section": "A",
+    "projectTitle": "MuMu (Museum Discovery & Visit Optimization)",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://mumu.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1TD7t3gLtR5tWcBFmmjU9uMwL8cHorqvM/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "zhangflala_4553347_145881707_IS549_MuMu_Technical_Report_FlalaZhang.pdf",
+        "displayName": "IS549 MuMu Technical Report FlalaZhang",
+        "url": "/docs/reports/flala-zhang_zhangflala-4553347-145881707-is549-mumu-technical-report-fla.pdf",
+        "type": "pdf"
+      },
+      {
+        "filename": "zhangflala_4553347_145881743_IS549_Slides_MuMu.pdf",
+        "displayName": "IS549 Slides MuMu",
+        "url": "/docs/reports/flala-zhang_zhangflala-4553347-145881743-is549-slides-mumu.pdf",
+        "type": "pdf"
+      },
+      {
+        "filename": "zhangflala_4553347_145881704_IS549_MuMu_Technical_Report_FlalaZhang.docx",
+        "displayName": "IS549 MuMu Technical Report FlalaZhang",
+        "url": "/docs/reports/flala-zhang_zhangflala-4553347-145881704-is549-mumu-technical-report-fla.docx",
+        "type": "docx"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "zhang_flala4553347_question_38594633_145722166__IS549_HW2_FlalaZhang.pdf",
+        "displayName": "IS549 HW2 FlalaZhang",
+        "url": "/docs/hw2/flala-zhang_zhang-flala4553347-question-38594633-145722166--is549-hw2-fl.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "MuMu Atlas Builder",
+      "tagline": "Data enrichment pipeline that fills missing museum artwork and artist metadata from official APIs",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": true,
+      "integrations": [
+        "GitHub"
+      ],
+      "themeTags": [
+        "data-analysis",
+        "research",
+        "productivity",
+        "automation"
+      ]
+    },
+    "cleanProjectName": "MuMu",
+    "tagline": "AI museum discovery and visit optimization planner",
+    "keywords": [
+      "museums",
+      "culture",
+      "trip planning",
+      "discovery",
+      "arts"
+    ],
+    "hw1WebsiteUrl": "https://mumu.lovable.app",
+    "hw1Tagline": "MuMu — Creative design studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/flala_zhang.jpg",
+    "hw1SafeName": "flala_zhang",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/flala_zhang.jpg"
+  },
+  {
+    "slug": "gabriel-boadi",
+    "name": "Gabriel Boadi",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://baeztechsolutions.lovable.app",
+    "hw1Tagline": "Baez Tech Solutions — Technology services",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/gabriel_boadi.jpg",
+    "hw1SafeName": "gabriel_boadi"
+  },
+  {
+    "slug": "graeme-ampeire",
+    "name": "Graeme Ampeire",
+    "section": "B",
+    "projectTitle": "LMMC Smart Clinic Assistant",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1d5CtHKdSTa6ysr-Pgluv9-jmexw4toKj/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "ampeire_graeme4572219_question_38594639_146039515_Agentic AI for Real-World Tasks - Tutorial.pdf",
+        "displayName": "Agentic AI for Real-World Tasks - Tutorial",
+        "url": "/docs/hw2/graeme-ampeire_ampeire-graeme4572219-question-38594639-146039515-agentic-ai.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "SAP S/4HANA Implementation Scoping Agent",
+      "tagline": "Skills pack for SAP discovery and scoping that encodes enterprise architecture patterns into structured proposals",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": true,
+      "integrations": [
+        "GitHub"
+      ],
+      "themeTags": [
+        "project-management",
+        "compliance",
+        "research",
+        "coding"
+      ]
+    },
+    "cleanProjectName": "LMMC Smart Clinic Assistant",
+    "tagline": "AI clinic assistant for patient intake and healthcare support",
+    "keywords": [
+      "healthcare",
+      "clinic",
+      "medical",
+      "patient care",
+      "AI assistant"
+    ]
+  },
+  {
+    "slug": "hannah-renee-hoffmaster",
+    "name": "Hannah Renee Hoffmaster",
+    "section": "A",
+    "projectTitle": "GiveWiZe - Charity Navigator",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://givewize.org",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1V-Wjbu1j-EMy3eyFWgxeM3tICk2l_aXQ/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "hoffmasterhannahrenee_LATE_4175720_145980484_GiveWiZe_Technical_Report_v2.docx",
+        "displayName": "GiveWiZe Technical Report v2",
+        "url": "/docs/reports/hannah-renee-hoffmaster_hoffmasterhannahrenee-late-4175720-145980484-givewize-techni.docx",
+        "type": "docx"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "hoffmaster_hannah_renee4175720_question_38594633_145719582_givewize_tutorial.pdf",
+        "displayName": "givewize tutorial",
+        "url": "/docs/hw2/hannah-renee-hoffmaster_hoffmaster-hannah-renee4175720-question-38594633-145719582-g.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "GiveWiZe AI Agent Pipeline",
+      "tagline": "Three Claude agents for nonprofit profile enrichment, quality review, and personalized donor outreach",
+      "techStack": "Supabase Edge Functions",
+      "llmUsed": "Claude Sonnet",
+      "usesMcp": false,
+      "integrations": [
+        "Supabase"
+      ],
+      "themeTags": [
+        "nonprofit",
+        "data-analysis",
+        "email-management",
+        "automation"
+      ]
+    },
+    "cleanProjectName": "GiveWiZe",
+    "tagline": "AI-powered charity navigator for smarter giving decisions",
+    "keywords": [
+      "charity",
+      "donations",
+      "nonprofit",
+      "philanthropy",
+      "social impact"
+    ],
+    "hw1WebsiteUrl": "https://msispnw-hydrationwellness.lovable.app",
+    "hw1Tagline": "PNW Hydration & Wellness — Health boutique with IV therapy and supplements",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/hannah_renee_hoffmaster.jpg",
+    "hw1SafeName": "hannah_renee_hoffmaster",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/hannah_renee_hoffmaster.jpg"
+  },
+  {
+    "slug": "hardik-sharma",
+    "name": "Hardik Sharma",
+    "section": "B",
+    "projectTitle": "AI Portfolio Avatar",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://www.loom.com/share/f2b6c42d7ed14b66b096bbeb9e599ea6",
+    "technicalReports": [
+      {
+        "filename": "sharmahardik_LATE_4576100_146257936_549 PROJECT REPORT.pdf",
+        "displayName": "549 PROJECT REPORT",
+        "url": "/docs/reports/hardik-sharma_sharmahardik-late-4576100-146257936-549-project-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "AI Portfolio Avatar",
+    "tagline": "Interactive AI-powered personal portfolio and career showcase",
+    "keywords": [
+      "portfolio",
+      "career",
+      "personal branding",
+      "showcase",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://rainierprinting.lovable.app/",
+    "hw1Tagline": "Rainier Printing — Print shop",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/hardik_sharma.jpg",
+    "hw1SafeName": "hardik_sharma"
+  },
+  {
+    "slug": "holly-ostrom",
+    "name": "Holly Ostrom",
+    "section": "A",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://fabric-dreams-unfurled.lovable.app",
+    "hw1Tagline": "Holly's Fabrics — Fabric and sewing supplies shop",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/holly_ostrom.jpg",
+    "hw1SafeName": "holly_ostrom"
+  },
+  {
+    "slug": "james-kaminju",
+    "name": "James Kaminju",
+    "section": "A",
+    "projectTitle": "OpenCHS AI Assistant: Intelligent Call Documentation for GBV & Child Protection Helplines",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/jkaminju/openchs-ai-assistant",
+    "demoRecordingUrl": "https://www.loom.com/share/9a30cceb5f8549e2910ea45e142481a1",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "kaminju_james4477980_question_38594633_145826080_James_Kaminju_MSIS549_Assignment2_Tutorial.pdf",
+        "displayName": "James Kaminju MSIS549 Assignment2 Tutorial",
+        "url": "/docs/hw2/james-kaminju_kaminju-james4477980-question-38594633-145826080-james-kamin.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Grant Application Writer Pro",
+      "tagline": "Four-skill agentic workflow automating grant proposals from opportunity discovery through final submission",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail"
+      ],
+      "themeTags": [
+        "writing",
+        "nonprofit",
+        "productivity",
+        "research"
+      ]
+    },
+    "cleanProjectName": "OpenCHS AI Assistant",
+    "tagline": "Intelligent call documentation for child protection helplines",
+    "keywords": [
+      "child protection",
+      "helplines",
+      "documentation",
+      "GBV",
+      "social services"
+    ],
+    "hw1WebsiteUrl": "https://bitz-itc.lovable.app",
+    "hw1Tagline": "Bitz IT Consulting — Technology consulting services",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/james_kaminju.jpg",
+    "hw1SafeName": "james_kaminju"
+  },
+  {
+    "slug": "jessica-suga",
+    "name": "Jessica Suga",
+    "section": "B",
+    "projectTitle": "ShelfGuide: Reading Copilot",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://washington.zoom.us/rec/share/gmZJBpi_wn8Fc6fTdMzElOfnQ6WRsApfyTioDUPNIzD65Sn8jDuKBXlu3X7ATxKL.n3TsIh__DgkX9d_4",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "ShelfGuide",
+    "tagline": "AI reading copilot for personalized book recommendations",
+    "keywords": [
+      "books",
+      "reading",
+      "recommendations",
+      "AI copilot",
+      "literature"
+    ]
+  },
+  {
+    "slug": "ji-ko",
+    "name": "Ji Ko",
+    "section": "A",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://sja-photos.lovable.app/",
+    "hw1Tagline": "Sja.jpg — Local punk photographer in Chattanooga, Tennessee",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/ji_ko.jpg",
+    "hw1SafeName": "ji_ko"
+  },
+  {
+    "slug": "jiayi-liu",
+    "name": "Jiayi Liu",
+    "section": "B",
+    "projectTitle": "ClubScout AI",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://scout-insight-explorer.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1_VuKKsluAUIqt7J25RwjPyXX63I_NyLg/view?usp=share_link",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "liu_jiayi4563008_question_38594639_145869904_Tutorial Write-up.pdf",
+        "displayName": "Tutorial Write-up",
+        "url": "/docs/hw2/jiayi-liu_liu-jiayi4563008-question-38594639-145869904-tutorial-write-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Travel Planning Agentic AI System",
+      "tagline": "Three-skill workflow for personalized trip planning with real-time verification and budget optimization",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude Sonnet",
+      "usesMcp": true,
+      "integrations": [],
+      "themeTags": [
+        "travel",
+        "productivity",
+        "research",
+        "education"
+      ]
+    },
+    "cleanProjectName": "ClubScout AI",
+    "tagline": "AI-powered university club discovery and matching platform",
+    "keywords": [
+      "clubs",
+      "university",
+      "student life",
+      "discovery",
+      "matching"
+    ],
+    "hw1WebsiteUrl": "https://clubscout-discovery-ai.lovable.app",
+    "hw1Tagline": "ClubScout — Club and activity discovery",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/jiayi_liu.jpg",
+    "hw1SafeName": "jiayi_liu",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/jiayi_liu.jpg"
+  },
+  {
+    "slug": "jingying-deng",
+    "name": "Jingying Deng",
+    "section": "B",
+    "projectTitle": "Jewelry Trend",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://www.loom.com/share/a6f0ba95977b4abeb45a5c7596d2d0b9",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "deng_jingying4244497_question_38594639_146018049_HW2_Tutorial.pdf",
+        "displayName": "HW2 Tutorial",
+        "url": "/docs/hw2/jingying-deng_deng-jingying4244497-question-38594639-146018049-hw2-tutoria.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "BD Outreach Agent",
+      "tagline": "Agentic workflow for structured business development outreach with anti-hallucination guardrails",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [
+        "GitHub"
+      ],
+      "themeTags": [
+        "email-management",
+        "productivity",
+        "marketing",
+        "research"
+      ]
+    },
+    "cleanProjectName": "Jewelry Trend",
+    "tagline": "AI-driven jewelry trend analysis and style forecasting",
+    "keywords": [
+      "jewelry",
+      "fashion",
+      "trends",
+      "forecasting",
+      "style"
+    ],
+    "hw1WebsiteUrl": "https://wanli-ocean-bloom.lovable.app",
+    "hw1Tagline": "Wanli Ocean Bloom — Ocean-themed business",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/jingying_deng.jpg",
+    "hw1SafeName": "jingying_deng"
+  },
+  {
+    "slug": "joanne-shao",
+    "name": "Joanne Shao",
+    "section": "A",
+    "projectTitle": "TripMint-Smarter Trips, Better Redemptions",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://tripmint.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/1NTM2X-uy1kN3Ak0hfaWwX5POP1Vc_f_i?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "TripMint",
+    "tagline": "Smarter trip planning with better credit card reward redemptions",
+    "keywords": [
+      "travel",
+      "credit cards",
+      "rewards",
+      "trip planning",
+      "finance"
+    ],
+    "hw1WebsiteUrl": "https://tivity-tech.com/",
+    "hw1Tagline": "Tivity Tech & Consulting — US-based technology consulting",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/joanne_shao.jpg",
+    "hw1SafeName": "joanne_shao",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/joanne_shao.jpg"
+  },
+  {
+    "slug": "joel-bailin",
+    "name": "Joel Bailin",
+    "section": "A",
+    "projectTitle": "CutConsult Ai",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://cutconsultai.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1QYNWQBRfxqH26Z6R4GS50dzymAY5HAnL/view?usp=drive_link",
+    "technicalReports": [
+      {
+        "filename": "bailinjoel_4105444_145869130_MSIS 549 - Technical Report - Joel Bailin.pdf",
+        "displayName": "MSIS 549 - Technical Report - Joel Bailin",
+        "url": "/docs/reports/joel-bailin_bailinjoel-4105444-145869130-msis-549---technical-report---j.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "bailin_joel4105444_question_38594633_145711131_Tutorial WriteUp Joel Bailin.pdf",
+        "displayName": "Tutorial WriteUp Joel Bailin",
+        "url": "/docs/hw2/joel-bailin_bailin-joel4105444-question-38594633-145711131-tutorial-writ.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "AI Sales & Demo Prep Agent",
+      "tagline": "Agentic workflow to automate sales pitch preparation, audience analysis, and follow-up content creation",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "marketing",
+        "productivity",
+        "email-management",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "CutConsult AI",
+    "tagline": "AI consulting assistant for hair styling and grooming advice",
+    "keywords": [
+      "hairstyling",
+      "grooming",
+      "beauty",
+      "consulting",
+      "personalization"
+    ],
+    "hw1WebsiteUrl": "https://cutsbyjoel.lovable.app/",
+    "hw1Tagline": "Cuts by Joel — Premium barber with classic and modern haircuts",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/joel_bailin.jpg",
+    "hw1SafeName": "joel_bailin",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/joel_bailin.jpg"
+  },
+  {
+    "slug": "li-huai",
+    "name": "Li Huai",
+    "section": "B",
+    "projectTitle": "SimplyCook",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1Wu_STSjAvzw76aN3lVMtdkvs2WByD8x3/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "SimplyCook",
+    "tagline": "AI-powered cooking assistant for simple and delicious meals",
+    "keywords": [
+      "cooking",
+      "recipes",
+      "food",
+      "meal planning",
+      "AI assistant"
+    ],
+    "hw1WebsiteUrl": "https://simplycook.lovable.app/",
+    "hw1Tagline": "SimplyCook — Recipe and cooking platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/li_huai.jpg",
+    "hw1SafeName": "li_huai"
+  },
+  {
+    "slug": "lj-reiter",
+    "name": "LJ Reiter",
+    "section": "A",
+    "projectTitle": "Encore AI - Broadway Trip Planner Agent",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://encore-show-buddy.lovable.app/auth",
+    "demoRecordingUrl": "https://youtu.be/Mh-s7df47Jo",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "reiter_lj4021384_question_38594633_145749149_Tutorial Write-Up - HW 2 (LJ Reiter).pdf",
+        "displayName": "Tutorial Write-Up - HW 2 (LJ Reiter)",
+        "url": "/docs/hw2/lj-reiter_reiter-lj4021384-question-38594633-145749149-tutorial-write-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Infosec Job Search Skills Pack",
+      "tagline": "Modular skills workflow for cybersecurity job hunting with resume tailoring and cover letter generation",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "job-search",
+        "career",
+        "productivity",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Encore AI",
+    "tagline": "Broadway trip planner agent for theater enthusiasts",
+    "keywords": [
+      "broadway",
+      "theater",
+      "entertainment",
+      "trip planning",
+      "NYC"
+    ],
+    "hw1WebsiteUrl": "https://card-wiz-rewards.lovable.app",
+    "hw1Tagline": "StreetCred — Maximize credit card rewards with smart tracking",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/lj_reiter.jpg",
+    "hw1SafeName": "lj_reiter",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/lj_reiter.jpg"
+  },
+  {
+    "slug": "malvika-sanghvi",
+    "name": "Malvika Sanghvi",
+    "section": "B",
+    "projectTitle": "SkinSkore AI",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://youtu.be/e5KgX8Y6F94",
+    "technicalReports": [
+      {
+        "filename": "sanghvimalvika_4412003_146216662_MalvikaS_SkinSkoreAI_Technical_Report.docx",
+        "displayName": "MalvikaS SkinSkoreAI Technical Report",
+        "url": "/docs/reports/malvika-sanghvi_sanghvimalvika-4412003-146216662-malvikas-skinskoreai-techni.docx",
+        "type": "docx"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "SkinSkore AI",
+    "tagline": "AI skin analysis and personalized skincare recommendations",
+    "keywords": [
+      "skincare",
+      "beauty",
+      "dermatology",
+      "health",
+      "personalization"
+    ],
+    "hw1WebsiteUrl": "https://pratham-mjs.lovable.app",
+    "hw1Tagline": "Pratham — Educational services",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/malvika_sanghvi.jpg",
+    "hw1SafeName": "malvika_sanghvi"
+  },
+  {
+    "slug": "manaswee-sukhatankar",
+    "name": "Manaswee Sukhatankar",
+    "section": "A",
+    "projectTitle": "AI Project Planner",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/16CpTZp-BPyBfvzye8FVVXBgmHM3vmMj-/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "AI Project Planner",
+    "tagline": "AI-powered project planning and task management assistant",
+    "keywords": [
+      "project management",
+      "planning",
+      "tasks",
+      "productivity",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://rolls-rolls-sushi.lovable.app/",
+    "hw1Tagline": "Rolls & Rolls + Sushi — Sushi restaurant in Bellevue, WA",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/manaswee_sukhatankar.jpg",
+    "hw1SafeName": "manaswee_sukhatankar"
+  },
+  {
+    "slug": "mario-ge",
+    "name": "mario ge",
+    "section": "A",
+    "projectTitle": "BuilderPCAI",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://whatismynextpc.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1r20Lnt8RVtRRN3KirjSd8fSxRnuqfQ--/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "gemario_LATE_4125940_145891469_MSIS_549_Course_Project_Technical_Report_Homuing_Ge.pdf",
+        "displayName": "MSIS 549 Course Project Technical Report Homuing Ge",
+        "url": "/docs/reports/mario-ge_gemario-late-4125940-145891469-msis-549-course-project-techn.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "ge_mario4125940_question_38594633_145887692_HW2_tutorial_Houming_ge.pdf",
+        "displayName": "HW2 tutorial Houming ge",
+        "url": "/docs/hw2/mario-ge_ge-mario4125940-question-38594633-145887692-hw2-tutorial-hou.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "N8N Job Searcher 696",
+      "tagline": "Automated job discovery and evaluation workflow with AI-based seniority validation and resume matching",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Gemini",
+      "usesMcp": false,
+      "integrations": [
+        "Discord",
+        "GitHub",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "job-search",
+        "productivity",
+        "data-analysis"
+      ]
+    },
+    "cleanProjectName": "BuilderPCAI",
+    "tagline": "AI assistant for building your next custom PC configuration",
+    "keywords": [
+      "PC building",
+      "hardware",
+      "computers",
+      "configuration",
+      "tech"
+    ],
+    "hw1WebsiteUrl": "https://thaitom.lovable.app",
+    "hw1Tagline": "Thai Tom — Authentic Thai restaurant",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/mario_ge.jpg",
+    "hw1SafeName": "mario_ge",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/mario_ge.jpg"
+  },
+  {
+    "slug": "martin-guan",
+    "name": "Martin Guan",
+    "section": "A",
+    "projectTitle": "Home Barista",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://lovable.dev/projects/3232bb7b-d03b-47c0-8cda-157c14dc14ec?magic_link=mc_2eb1316b-73c3-4134-98ae-3829585b834b",
+    "demoRecordingUrl": "https://washington.zoom.us/rec/share/2VlcUaSnaRD9zkkkW04MwjfipegXGTA22zxHUUpbFUsOI_Qmtrsf_OyHC-zX-WEM.ljLBCGlyqw8v_Z_v?startTime=1771529500000",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Home Barista",
+    "tagline": "AI assistant for perfecting your home coffee brewing",
+    "keywords": [
+      "coffee",
+      "brewing",
+      "home barista",
+      "recipes",
+      "food"
+    ],
+    "hw1WebsiteUrl": "https://someprint.lovable.app",
+    "hw1Tagline": "Some Print Studio — Risograph printing studio in Toronto, Canada",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/martin_guan.jpg",
+    "hw1SafeName": "martin_guan",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/martin_guan.jpg"
+  },
+  {
+    "slug": "masud-lewis",
+    "name": "Masud Lewis",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://matum.masudlewis.com/",
+    "hw1Tagline": "Matum — Personal brand and portfolio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/masud_lewis.jpg",
+    "hw1SafeName": "masud_lewis"
+  },
+  {
+    "slug": "minseok-choi",
+    "name": "Minseok Choi",
+    "section": "A",
+    "projectTitle": "Golf Trip Advisor",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1tCZlg62Dnf5lLM5VzbCA6sW2w1UQwlMH/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "choi_minseok3652456_question_38594633_145726322_Agentic Flow Tutorial.pdf",
+        "displayName": "Agentic Flow Tutorial",
+        "url": "/docs/hw2/minseok-choi_choi-minseok3652456-question-38594633-145726322-agentic-flow.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Agentic ETL - Scraped HTML to Budgeted Shopping",
+      "tagline": "n8n workflow automating web scraping, data parsing, and budget-optimized shopping combinations",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Gemini Flash",
+      "usesMcp": false,
+      "integrations": [
+        "GitHub"
+      ],
+      "themeTags": [
+        "data-analysis",
+        "finance",
+        "productivity",
+        "coding"
+      ]
+    },
+    "cleanProjectName": "Golf Trip Advisor",
+    "tagline": "AI-powered golf trip planning and course recommendation tool",
+    "keywords": [
+      "golf",
+      "sports",
+      "travel",
+      "trip planning",
+      "recreation"
+    ],
+    "hw1WebsiteUrl": "https://truthbyyou.lovable.app/",
+    "hw1Tagline": "NewsLens — Cut through information overload with curated news",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/minseok_choi.jpg",
+    "hw1SafeName": "minseok_choi"
+  },
+  {
+    "slug": "miranda-sarah-grato",
+    "name": "Miranda Sarah Grato",
+    "section": "B",
+    "projectTitle": "Agent-Train",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/MSGrato/primate-training-hub.git",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1hRWkH-XrF3oIENUzi5HV83zyrsr76waL/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "gratomirandasarah_4056507_146122386_MGrato Technical Report - Agent Train-1.pdf",
+        "displayName": "MGrato Technical Report - Agent Train-1",
+        "url": "/docs/reports/miranda-sarah-grato_gratomirandasarah-4056507-146122386-mgrato-technical-report-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "Agent-Train",
+    "tagline": "AI training framework for building and evaluating agents",
+    "keywords": [
+      "AI training",
+      "agent development",
+      "machine learning",
+      "evaluation",
+      "framework"
+    ],
+    "hw1WebsiteUrl": "https://biomo.lovable.app/",
+    "hw1Tagline": "BioMo — Biotechnology platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/miranda_sarah_grato.jpg",
+    "hw1SafeName": "miranda_sarah_grato"
+  },
+  {
+    "slug": "mirell-uribe",
+    "name": "Mirell Uribe",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://rivieramayaxperiences.lovable.app/",
+    "hw1Tagline": "Riviera Maya Xperiences — Travel experiences in Mexico",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/mirell_uribe.jpg",
+    "hw1SafeName": "mirell_uribe"
+  },
+  {
+    "slug": "mubina-raza",
+    "name": "Mubina Raza",
+    "section": "A",
+    "projectTitle": "Attune AI,\n\nweAttuned.com\n\nan emotional intelligence application that help people navigate their daily communication whether it’s with colleagues at work or friends or family. This application provide practical advice to navigate some of the most common areas of our life..",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://weattuned.com",
+    "demoRecordingUrl": "https://drive.google.com/file/d/10FtcyXEZm2BRz99P9DHuM4rZtc17hsAD/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "raza_mubina4567824_question_38594633_145737939_tutorial Reachby3Cs.pdf",
+        "displayName": "tutorial Reachby3Cs",
+        "url": "/docs/hw2/mubina-raza_raza-mubina4567824-question-38594633-145737939-tutorial-reac.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Reach by the Three Cs",
+      "tagline": "Contextual engagement system helping founders enter relevant online conversations and build community credibility",
+      "techStack": "Custom Agent",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "LinkedIn",
+        "Reddit"
+      ],
+      "themeTags": [
+        "marketing",
+        "community-building",
+        "research",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Attune AI",
+    "tagline": "Emotional intelligence app for navigating daily communication",
+    "keywords": [
+      "emotional intelligence",
+      "communication",
+      "relationships",
+      "wellness",
+      "self-improvement"
+    ],
+    "hw1WebsiteUrl": "https://attune-ai-my-circle-of-influence.vercel.app",
+    "hw1Tagline": "Attune AI — Emotional intelligence and relationship coaching app",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/mubina_raza.jpg",
+    "hw1SafeName": "mubina_raza",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/mubina_raza.jpg"
+  },
+  {
+    "slug": "nathan-fitzgerald",
+    "name": "Nathan Fitzgerald",
+    "section": "B",
+    "projectTitle": "histaTrack",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://histatrack.vercel.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1SodaXBwtaa-tvxgv9Z0QhzJNJsBdtFnU/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "fitzgeraldnathan_3139206_146080677_HistaTrack_MSIS549_Report_FINAL.pdf",
+        "displayName": "HistaTrack MSIS549 Report FINAL",
+        "url": "/docs/reports/nathan-fitzgerald_fitzgeraldnathan-3139206-146080677-histatrack-msis549-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "histaTrack",
+    "tagline": "Histamine intolerance tracking and dietary management tool",
+    "keywords": [
+      "health",
+      "diet",
+      "histamine",
+      "food intolerance",
+      "tracking"
+    ],
+    "hw1WebsiteUrl": "https://archetype-mindscape-glow.lovable.app",
+    "hw1Tagline": "Archetype Mindscape — Creative design",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/nathan_fitzgerald.jpg",
+    "hw1SafeName": "nathan_fitzgerald",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/nathan_fitzgerald.jpg"
+  },
+  {
+    "slug": "nazim-zerrouki",
+    "name": "Nazim Zerrouki",
+    "section": "A",
+    "projectTitle": "JoraFlow 2 - A Serverless Approach to Automated Job Tracking",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://nazimz-joraflow2.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1nOXiJ5Vnz4b17Vpq6uXwyllckyyrxMtx/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "zerroukinazim_LATE_3652600_145939264_Technical Report_ JoraFlow v2.pdf",
+        "displayName": "Technical Report  JoraFlow v2",
+        "url": "/docs/reports/nazim-zerrouki_zerroukinazim-late-3652600-145939264-technical-report--joraf.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "JoraFlow 2",
+    "tagline": "Serverless automated job application tracking system",
+    "keywords": [
+      "job tracking",
+      "automation",
+      "serverless",
+      "career",
+      "applications"
+    ],
+    "hw1WebsiteUrl": "https://nazimzee8.github.io/Photography_Website/",
+    "hw1Tagline": "Michael Watson Photography — Pacific Northwest visual storytelling",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/nazim_zerrouki.jpg",
+    "hw1SafeName": "nazim_zerrouki",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/nazim_zerrouki.jpg"
+  },
+  {
+    "slug": "nicholas-ray-german",
+    "name": "Nicholas Ray German",
+    "section": "B",
+    "projectTitle": "Cafedex.online",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1DQkLTbRViMbvpwkSe9uKVk9rcnhP_QYi/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Cafedex",
+    "tagline": "Online encyclopedia and discovery platform for coffee shops",
+    "keywords": [
+      "coffee",
+      "cafe",
+      "discovery",
+      "directory",
+      "local"
+    ]
+  },
+  {
+    "slug": "norah-alomaim",
+    "name": "Norah Alomaim",
+    "section": "B",
+    "projectTitle": "SA'AI - Smart Auditor AI",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://saai-audit.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/1C_J5iJDc5bZbGMt6I6DJqYEF1Wcq0R4e",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "SA'AI",
+    "tagline": "Smart Auditor AI for intelligent audit automation",
+    "keywords": [
+      "auditing",
+      "compliance",
+      "finance",
+      "automation",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://give-me-pizza-hail.lovable.app",
+    "hw1Tagline": "Give Me Pizza — Pizza delivery service",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/norah_alomaim.jpg",
+    "hw1SafeName": "norah_alomaim",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/norah_alomaim.jpg"
+  },
+  {
+    "slug": "osman-mahmud",
+    "name": "Osman Mahmud",
+    "section": "A",
+    "projectTitle": "AI Access Navigator",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1lXcfFG15tTIxDEMoNP3as_tHiFicDmVZ/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "mahmud_osman3797630_question_38594633_145744451_Research and Security Awareness Using Agentic AI for Real-World Tasks.pdf",
+        "displayName": "Research and Security Awareness Using Agentic AI for Real-World Tasks",
+        "url": "/docs/hw2/osman-mahmud_mahmud-osman3797630-question-38594633-145744451-research-and.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Daily Cybersecurity Digest Agent",
+      "tagline": "n8n workflow automating security news aggregation, deduplication, summarization, and weekly reporting",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "RSS Feeds"
+      ],
+      "themeTags": [
+        "security",
+        "email-management",
+        "productivity",
+        "data-analysis"
+      ]
+    },
+    "cleanProjectName": "AI Access Navigator",
+    "tagline": "AI tool for navigating accessibility resources and support",
+    "keywords": [
+      "accessibility",
+      "disability",
+      "navigation",
+      "resources",
+      "inclusion"
+    ],
+    "hw1WebsiteUrl": "https://eritreanmcc.lovable.app/",
+    "hw1Tagline": "SEMCC — Seattle Eritrean Muslim Community Center",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/osman_mahmud.jpg",
+    "hw1SafeName": "osman_mahmud"
+  },
+  {
+    "slug": "parul-sachdev",
+    "name": "Parul Sachdev",
+    "section": "A",
+    "projectTitle": "AI_Assisted Targeted Outreach Tool",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://drive.google.com/drive/folders/183K2dArI0XhAoqeD8b1FmhfP_BdIMU9C?usp=sharing",
+    "demoRecordingUrl": "https://drive.google.com/drive/folders/183K2dArI0XhAoqeD8b1FmhfP_BdIMU9C?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "sachdevparul_4567962_145715901_Technical_Report_AI_Assisted_Targeted_Outreach_Tool_FINAL_with_Addendum_v2.pdf",
+        "displayName": "Technical Report AI Assisted Targeted Outreach Tool FINAL with Addendum v2",
+        "url": "/docs/reports/parul-sachdev_sachdevparul-4567962-145715901-technical-report-ai-assisted-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "sachdev_parul4567962_question_38594633_145704294_Grading_Agent_Tutorial_Writeup.pdf",
+        "displayName": "Grading Agent Tutorial Writeup",
+        "url": "/docs/hw2/parul-sachdev_sachdev-parul4567962-question-38594633-145704294-grading-age.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Grading Agent",
+      "tagline": "Agentic workflow automating open-ended response grading with rubric parsing, scoring, and instructor flagging",
+      "techStack": "Custom Python Agent",
+      "llmUsed": "SentenceTransformers",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "education",
+        "productivity",
+        "data-analysis",
+        "research"
+      ]
+    },
+    "cleanProjectName": "AI Targeted Outreach",
+    "tagline": "AI-assisted tool for personalized and targeted outreach campaigns",
+    "keywords": [
+      "outreach",
+      "marketing",
+      "campaigns",
+      "personalization",
+      "automation"
+    ],
+    "hw1WebsiteUrl": "https://circlehill.lovable.app/",
+    "hw1Tagline": "Circle Hill Apartments — Apartment community in Arlington Heights, IL",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/parul_sachdev.jpg",
+    "hw1SafeName": "parul_sachdev"
+  },
+  {
+    "slug": "prajakta-kurulkar",
+    "name": "Prajakta Kurulkar",
+    "section": "A",
+    "projectTitle": "ClearAid",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://clearaid.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1MfxVoUEcP1L9z8EUcu_6pTb2u3-erqSJ/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "kurulkarprajakta_4564084_145809110_Clearaid_Technical Report.pdf",
+        "displayName": "Clearaid Technical Report",
+        "url": "/docs/reports/prajakta-kurulkar_kurulkarprajakta-4564084-145809110-clearaid-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "kurulkar_prajakta4564084_question_38594633_145715302_Clearaid_HW2_Report.pdf",
+        "displayName": "Clearaid HW2 Report",
+        "url": "/docs/hw2/prajakta-kurulkar_kurulkar-prajakta4564084-question-38594633-145715302-clearai.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "ClearAid",
+      "tagline": "AI-guided benefits discovery and application navigation for government and community services",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": true,
+      "integrations": [],
+      "themeTags": [
+        "education",
+        "healthcare",
+        "research",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "ClearAid",
+    "tagline": "AI-powered platform for transparent charitable giving and aid",
+    "keywords": [
+      "charity",
+      "transparency",
+      "aid",
+      "donations",
+      "social impact"
+    ],
+    "hw1WebsiteUrl": "https://chaukhatdesigns.lovable.app/",
+    "hw1Tagline": "Chaukhat Designs — Interior design studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/prajakta_kurulkar.jpg",
+    "hw1SafeName": "prajakta_kurulkar",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/prajakta_kurulkar.jpg"
+  },
+  {
+    "slug": "priyanka-patil",
+    "name": "Priyanka Patil",
+    "section": "B",
+    "projectTitle": "*************************\nTechnical Debt Negotiator\n*************************\n\nAI powered tool that turn hidden engineering debt into dollar costs and get a data-backed answer: refactor first, or build now?",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://priyanka-patil-tech.github.io/technical-debt-negotiator/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1-1miaV66_RJvtyUFIheCKKxkKjDk4aun/view",
+    "technicalReports": [
+      {
+        "filename": "patilpriyanka_4521493_146230357_TechnicalReport.pdf",
+        "displayName": "TechnicalReport",
+        "url": "/docs/reports/priyanka-patil_patilpriyanka-4521493-146230357-technicalreport.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "patil_priyanka4521493_question_38594639_146193220_JobApplicationSkillTutorial.pdf",
+        "displayName": "JobApplicationSkillTutorial",
+        "url": "/docs/hw2/priyanka-patil_patil-priyanka4521493-question-38594639-146193220-jobapplica.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Resume Tailoring & Job Fit Skills Pack",
+      "tagline": "Four-skill workflow for intelligent job fit scoring, resume tailoring, cover letter generation, and company research",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": true,
+      "integrations": [],
+      "themeTags": [
+        "job-search",
+        "career",
+        "productivity",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Technical Debt Negotiator",
+    "tagline": "Turn hidden engineering debt into dollar costs for data-backed decisions",
+    "keywords": [
+      "technical debt",
+      "engineering",
+      "software",
+      "cost analysis",
+      "decision making"
+    ],
+    "hw1WebsiteUrl": "https://namahayoga.lovable.app/",
+    "hw1Tagline": "Namaha Yoga — Yoga studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/priyanka_patil.jpg",
+    "hw1SafeName": "priyanka_patil",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/priyanka_patil.jpg"
+  },
+  {
+    "slug": "rachel-lorentson",
+    "name": "Rachel Lorentson",
+    "section": "A",
+    "projectTitle": "TrashTalk",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://trashtalk.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1CR-bGxKJdFnfFz3NGz855ijdkzIPqK8N/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "lorentsonrachel_4567029_145842718_TrashTalk_Technical_Report_Rachel_Lorentson.pdf",
+        "displayName": "TrashTalk Technical Report Rachel Lorentson",
+        "url": "/docs/reports/rachel-lorentson_lorentsonrachel-4567029-145842718-trashtalk-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "TrashTalk",
+    "tagline": "AI assistant for waste sorting and sustainability guidance",
+    "keywords": [
+      "sustainability",
+      "recycling",
+      "waste management",
+      "environment",
+      "green tech"
+    ],
+    "hw1WebsiteUrl": "https://carsonpickett.lovable.app/",
+    "hw1Tagline": "Carson Pickett's Artist Page — PNW photographer, painter, and potter",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/rachel_lorentson.jpg",
+    "hw1SafeName": "rachel_lorentson",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/rachel_lorentson.jpg"
+  },
+  {
+    "slug": "rithvik-ravi",
+    "name": "Rithvik Ravi",
+    "section": "B",
+    "projectTitle": "Fpl CoPilot",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/srravi-svg/fpl-copliot.git",
+    "demoRecordingUrl": "https://uw.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=70918cea-fdf3-48bd-b955-b3fc00271a94",
+    "technicalReports": [
+      {
+        "filename": "ravirithvik_3717637_146155091_FPL_Copilot_Technical_Report.pdf",
+        "displayName": "FPL Copilot Technical Report",
+        "url": "/docs/reports/rithvik-ravi_ravirithvik-3717637-146155091-fpl-copilot-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "ravi_rithvik3717637_question_38594639_146031819_fpl_skills_tutorial.pdf",
+        "displayName": "fpl skills tutorial",
+        "url": "/docs/hw2/rithvik-ravi_ravi-rithvik3717637-question-38594639-146031819-fpl-skills-t.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "FPL Weekly Decision Agent",
+      "tagline": "Agentic AI skills pack for Fantasy Premier League team optimization and weekly decision-making",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "OpenAI GPT, Claude",
+      "usesMcp": false,
+      "integrations": [
+        "GitHub"
+      ],
+      "themeTags": [
+        "sports",
+        "decision-support",
+        "productivity",
+        "gaming"
+      ]
+    },
+    "cleanProjectName": "FPL CoPilot",
+    "tagline": "AI copilot for Fantasy Premier League strategy and analysis",
+    "keywords": [
+      "fantasy sports",
+      "soccer",
+      "premier league",
+      "analytics",
+      "strategy"
+    ],
+    "hw1WebsiteUrl": "https://maljanoob.lovable.app",
+    "hw1Tagline": "Maljanoob — Creative project",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/rithvik_ravi.jpg",
+    "hw1SafeName": "rithvik_ravi"
+  },
+  {
+    "slug": "rob-coslick",
+    "name": "Rob Coslick",
+    "section": "B",
+    "projectTitle": "Decision Control Tower",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://uw.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=001ba024-d645-4cf2-b217-b3fd00586679",
+    "technicalReports": [
+      {
+        "filename": "coslickrob_4553345_146224536_Decision_Control_Tower_Final_Report_MSIS549.pdf",
+        "displayName": "Decision Control Tower Final Report MSIS549",
+        "url": "/docs/reports/rob-coslick_coslickrob-4553345-146224536-decision-control-tower-final-re.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "coslick_rob4553345_question_38594639_146220503_HW2 MSIS549.pdf",
+        "displayName": "HW2 MSIS549",
+        "url": "/docs/hw2/rob-coslick_coslick-rob4553345-question-38594639-146220503-hw2-msis549.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Deal Scout",
+      "tagline": "Automated daily deal monitoring and email digest delivery for product price tracking",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Claude Sonnet",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail"
+      ],
+      "themeTags": [
+        "shopping",
+        "e-commerce",
+        "price-monitoring",
+        "email-automation"
+      ]
+    },
+    "cleanProjectName": "Decision Control Tower",
+    "tagline": "Centralized AI dashboard for strategic decision-making support",
+    "keywords": [
+      "decision making",
+      "dashboard",
+      "strategy",
+      "analytics",
+      "business intelligence"
+    ]
+  },
+  {
+    "slug": "saifullah-shaik",
+    "name": "Saifullah Shaik",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://www.ridelytics.dev/",
+    "hw1Tagline": "Ridelytics — Ride analytics platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/saifullah_shaik.jpg",
+    "hw1SafeName": "saifullah_shaik"
+  },
+  {
+    "slug": "sandrine-lepesqueux",
+    "name": "Sandrine Lepesqueux",
+    "section": "B",
+    "projectTitle": "Cognitra - Governed market intelligence system",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/SandrineLpx/COGNITRA",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1-Qrg-Zp8T4ADBGjdOgFde3tovH0xDLV5/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "lepesqueuxsandrine_4551988_146220287_COGNITRA_Technical_Report_202602.pdf",
+        "displayName": "COGNITRA Technical Report 202602",
+        "url": "/docs/reports/sandrine-lepesqueux_lepesqueuxsandrine-4551988-146220287-cognitra-technical-repo.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [],
+    "cleanProjectName": "Cognitra",
+    "tagline": "Governed market intelligence system with AI-powered insights",
+    "keywords": [
+      "market intelligence",
+      "research",
+      "analysis",
+      "governance",
+      "business"
+    ],
+    "hw1WebsiteUrl": "https://sbc-temporary.lovable.app/",
+    "hw1Tagline": "SBC — Small business consulting",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/sandrine_lepesqueux.jpg",
+    "hw1SafeName": "sandrine_lepesqueux"
+  },
+  {
+    "slug": "selene-jin",
+    "name": "Selene Jin",
+    "section": "A",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://joconsignment.lovable.app/",
+    "hw1Tagline": "JOJO's Consignment — Celebrity merchandise trading platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/selene_jin.jpg",
+    "hw1SafeName": "selene_jin"
+  },
+  {
+    "slug": "shaohan-hu",
+    "name": "shaohan hu",
+    "section": "A",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://tutunails-studio.lovable.app",
+    "hw1Tagline": "TUTUNAILS — Cute-luxe nail studio in Bellevue, WA",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/shaohan_hu.jpg",
+    "hw1SafeName": "shaohan_hu"
+  },
+  {
+    "slug": "shin-tran",
+    "name": "Shin Tran",
+    "section": "B",
+    "projectTitle": "S&P 500 Earnings Terminal",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://www.youtube.com/watch?v=bNn3YuLU-bk",
+    "technicalReports": [
+      {
+        "filename": "transhin_3131827_145979046_Technical Report.pdf",
+        "displayName": "Technical Report",
+        "url": "/docs/reports/shin-tran_transhin-3131827-145979046-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "tran_shin3131827_question_38594639_145701871_Assignment 2 Tutorial.pdf",
+        "displayName": "Assignment 2 Tutorial",
+        "url": "/docs/hw2/shin-tran_tran-shin3131827-question-38594639-145701871-assignment-2-tu.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Daily Market News Aggregation",
+      "tagline": "Automated daily market news aggregation from RSS feeds with AI-powered email newsletter",
+      "techStack": "n8n Workflow",
+      "llmUsed": "OpenAI GPT, Gemini",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail",
+        "RSS Feeds"
+      ],
+      "themeTags": [
+        "finance",
+        "news-aggregation",
+        "email-automation",
+        "market-research"
+      ]
+    },
+    "cleanProjectName": "S&P 500 Earnings Terminal",
+    "tagline": "AI-powered S&P 500 earnings analysis and financial terminal",
+    "keywords": [
+      "finance",
+      "stocks",
+      "earnings",
+      "S&P 500",
+      "investment analysis"
+    ],
+    "hw1WebsiteUrl": "https://beyondthebooks.lovable.app/",
+    "hw1Tagline": "Beyond the Books — Educational resources",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/shin_tran.jpg",
+    "hw1SafeName": "shin_tran"
+  },
+  {
+    "slug": "shraddha-mahangare",
+    "name": "Shraddha Mahangare",
+    "section": "B",
+    "projectTitle": "An Automated Multi-Agent Framework for Chatbot Evaluation\n\nGRAPE - GRill Agent Persona Eval",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://synth-evaluation.vercel.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1GkuPcoQao2ILS-ptKngk7f1vJE3pw3pR/view?usp=drive_link",
+    "technicalReports": [
+      {
+        "filename": "mahangareshraddha_4570539_146167353_GRAPE-Technical-Report.pdf",
+        "displayName": "GRAPE-Technical-Report",
+        "url": "/docs/reports/shraddha-mahangare_mahangareshraddha-4570539-146167353-grape-technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "mahangare_shraddha4570539_question_38594639_146055329_MSIS549_HW2_Tutorial_FINAL.pdf",
+        "displayName": "MSIS549 HW2 Tutorial FINAL",
+        "url": "/docs/hw2/shraddha-mahangare_mahangare-shraddha4570539-question-38594639-146055329-msis54.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Data Quality Pipeline",
+      "tagline": "Three-skill Claude system for automated data quality inspection, cleaning, and reporting",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "OpenAI GPT, Claude",
+      "usesMcp": true,
+      "integrations": [],
+      "themeTags": [
+        "data-analysis",
+        "data-quality",
+        "productivity",
+        "compliance"
+      ]
+    },
+    "cleanProjectName": "GRAPE",
+    "tagline": "Automated multi-agent framework for chatbot evaluation",
+    "keywords": [
+      "chatbot evaluation",
+      "multi-agent",
+      "testing",
+      "QA",
+      "AI evaluation"
+    ],
+    "hw1WebsiteUrl": "https://shraddhaclasses.lovable.app/",
+    "hw1Tagline": "Shraddha Classes — Tutoring services",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/shraddha_mahangare.jpg",
+    "hw1SafeName": "shraddha_mahangare",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/shraddha_mahangare.jpg"
+  },
+  {
+    "slug": "soumya-thareja",
+    "name": "Soumya Thareja",
+    "section": "B",
+    "projectTitle": "OptiMeal: An Agentic AI System for Budget-Aware Meal Planning for International Students",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1kyipUOsnN_elp4FSbHOECxnSav9ClrDp/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "OptiMeal",
+    "tagline": "Budget-aware AI meal planning for international students",
+    "keywords": [
+      "meal planning",
+      "budget",
+      "food",
+      "international students",
+      "nutrition"
+    ],
+    "hw1WebsiteUrl": "https://shine-bright-market.lovable.app",
+    "hw1Tagline": "Shine Bright Market — Online marketplace",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/soumya_thareja.jpg",
+    "hw1SafeName": "soumya_thareja"
+  },
+  {
+    "slug": "sraddha-chakraborty",
+    "name": "Sraddha Chakraborty",
+    "section": "A",
+    "projectTitle": "LumenTrip",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://lumentrip.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1e_Dm4CmbDJXH4AP65rAZsEdWochATNrc/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "chakraborty_sraddha4181377_question_38594633_145814021_Automating Job Discovery with an Agentic AI Workflow.pdf",
+        "displayName": "Automating Job Discovery with an Agentic AI Workflow",
+        "url": "/docs/hw2/sraddha-chakraborty_chakraborty-sraddha4181377-question-38594633-145814021-autom.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "LinkedIn Job Discovery Agent",
+      "tagline": "Automated daily job posting scraper and scorer with deduplication and email summaries",
+      "techStack": "n8n Workflow",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail",
+        "RSS Feeds",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "job-search",
+        "recruitment",
+        "career",
+        "productivity"
+      ]
+    },
+    "cleanProjectName": "LumenTrip",
+    "tagline": "AI-illuminated travel planning for memorable trip experiences",
+    "keywords": [
+      "travel",
+      "trip planning",
+      "itinerary",
+      "AI",
+      "discovery"
+    ],
+    "hw1WebsiteUrl": "https://twistoftastebychandrima.lovable.app",
+    "hw1Tagline": "Twist of Taste by Chandrima — Bengali and North Indian cloud kitchen",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/sraddha_chakraborty.jpg",
+    "hw1SafeName": "sraddha_chakraborty",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/sraddha_chakraborty.jpg"
+  },
+  {
+    "slug": "swati-choudhury",
+    "name": "Swati Choudhury",
+    "section": "B",
+    "projectTitle": "WayVion - an AI powered, personalized and adaptive learning assistant.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://pathfinderairoadmap.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1Y4uprUdpsWtMmWIi__L0-31nf1GQTQYw/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "WayVion",
+    "tagline": "AI-powered personalized and adaptive learning assistant",
+    "keywords": [
+      "education",
+      "learning",
+      "personalization",
+      "adaptive",
+      "tutoring"
+    ],
+    "hw1WebsiteUrl": "https://mandala-art-canvas.lovable.app/",
+    "hw1Tagline": "Mandala Art Canvas — Digital art studio",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/swati_choudhury.jpg",
+    "hw1SafeName": "swati_choudhury",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/swati_choudhury.jpg"
+  },
+  {
+    "slug": "taashi-manyanga",
+    "name": "Taashi Manyanga",
+    "section": "B",
+    "projectTitle": "Debate Juice- Sports\n\nEvidence-based sports analysis that identifies patterns, examines correlations, and presents findings with the nuance they deserve. No hot takes. No predictions. Just measured insights.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://github.com/taashim-eng/Debate-Juice-Sports.git",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1SQUV0mguQiTVi2LTz_fnGGt5E8qPZu5b/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "manyangataashi_4593772_146036889_MSIS 549 - Technical Report.pdf",
+        "displayName": "MSIS 549 - Technical Report",
+        "url": "/docs/reports/taashi-manyanga_manyangataashi-4593772-146036889-msis-549---technical-report.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "manyanga_taashi4593772_question_38594639_146132026_TUTORIAL_WRITEUP.pdf",
+        "displayName": "TUTORIAL WRITEUP",
+        "url": "/docs/hw2/taashi-manyanga_manyanga-taashi4593772-question-38594639-146132026-tutorial-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "LinkedIn Thought Leadership Agent",
+      "tagline": "Nine-skill system for generating authentic LinkedIn post series with MCP publishing",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude Opus",
+      "usesMcp": true,
+      "integrations": [
+        "GitHub",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "marketing",
+        "linkedin",
+        "content-creation",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Debate Juice",
+    "tagline": "Evidence-based sports analysis with measured insights, no hot takes",
+    "keywords": [
+      "sports analytics",
+      "debate",
+      "data analysis",
+      "evidence-based",
+      "insights"
+    ],
+    "hw1WebsiteUrl": "https://newrelobsterforthewin.lovable.app",
+    "hw1Tagline": "New Relo Bster — Restaurant concept",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/taashi_manyanga.jpg",
+    "hw1SafeName": "taashi_manyanga"
+  },
+  {
+    "slug": "taliah-farrukh",
+    "name": "Taliah Farrukh",
+    "section": "B",
+    "projectTitle": "Eishaf - Artificial Intelligence Stylist.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1VgrGvUeUGA_hJjxGRvMmqwWI2KDKeXG5/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "farrukh_taliah4560774_question_38594639_146226898_HW2 Tutorial_ Taliah.Farrukh.pdf",
+        "displayName": "HW2 Tutorial  Taliah.Farrukh",
+        "url": "/docs/hw2/taliah-farrukh_farrukh-taliah4560774-question-38594639-146226898-hw2-tutori.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Strategic Job Outreach Agent",
+      "tagline": "Four-skill system for crafting personalized job application emails with SQLite tracking",
+      "techStack": "OpenAI Codex CLI",
+      "llmUsed": "OpenAI Codex",
+      "usesMcp": true,
+      "integrations": [
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "job-search",
+        "career",
+        "email-management",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Eishaf",
+    "tagline": "AI-powered personal fashion stylist for curated outfit advice",
+    "keywords": [
+      "fashion",
+      "styling",
+      "AI stylist",
+      "personalization",
+      "wardrobe"
+    ],
+    "hw1WebsiteUrl": "https://thepintoresco.lovable.app",
+    "hw1Tagline": "The Pintoresco — Art and design",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/taliah_farrukh.jpg",
+    "hw1SafeName": "taliah_farrukh"
+  },
+  {
+    "slug": "tanima-shrivastava",
+    "name": "Tanima Shrivastava",
+    "section": "A",
+    "projectTitle": "CustomHelp",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1hpHZnYYgxdGWQJ36wraLxeBR9avUp-SO/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "shrivastavatanima_4569616_145880293_Technical Report_ CustomHelp.pdf",
+        "displayName": "Technical Report  CustomHelp",
+        "url": "/docs/reports/tanima-shrivastava_shrivastavatanima-4569616-145880293-technical-report--custom.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "shrivastava_tanima4569616_question_38594633_145877482_CustomsHelp Tutorial.pdf",
+        "displayName": "CustomsHelp Tutorial",
+        "url": "/docs/hw2/tanima-shrivastava_shrivastava-tanima4569616-question-38594633-145877482-custom.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "CustomHelp",
+      "tagline": "Hybrid ML-agentic system for customs valuations using YOLO detection and LangGraph research",
+      "techStack": "LangGraph Agent",
+      "llmUsed": "GPT-4o, Claude",
+      "usesMcp": false,
+      "integrations": [],
+      "themeTags": [
+        "compliance",
+        "security",
+        "computer-vision",
+        "research"
+      ]
+    },
+    "cleanProjectName": "CustomHelp",
+    "tagline": "AI-powered customizable help desk and support assistant",
+    "keywords": [
+      "customer support",
+      "help desk",
+      "automation",
+      "service",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://dr-madhulika-veterinary-clinic.lovable.app",
+    "hw1Tagline": "",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/tanima_shrivastava.jpg",
+    "hw1SafeName": "tanima_shrivastava"
+  },
+  {
+    "slug": "tiffany-nakamitsu",
+    "name": "Tiffany Nakamitsu",
+    "section": "B",
+    "projectTitle": "UrgentNow. \"3 steps. 30 seconds. Find urgent care, fast.\"An app that helps patients find directions to the geographically closest urgent care facility with the least amount of wait time.",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [
+      {
+        "filename": "nakamitsutiffany_3572617_146206462_Tiffany_Nakamitsu_UrgentNow_Technical_Report.docx (1).pdf",
+        "displayName": "Tiffany Nakamitsu UrgentNow Technical Report (1)",
+        "url": "/docs/reports/tiffany-nakamitsu_nakamitsutiffany-3572617-146206462-tiffany-nakamitsu-urgentn.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "nakamitsu_tiffany3572617_question_38594639_146067547_Tutorial write up of the email triage personal assistant.pdf",
+        "displayName": "Tutorial write up of the email triage personal assistant",
+        "url": "/docs/hw2/tiffany-nakamitsu_nakamitsu-tiffany3572617-question-38594639-146067547-tutoria.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Email Triage Personal Assistant",
+      "tagline": "Intelligent email routing and categorization system using LLM semantic analysis and Gmail labels",
+      "techStack": "n8n Workflow",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [
+        "Gmail"
+      ],
+      "themeTags": [
+        "email-management",
+        "productivity",
+        "task-automation",
+        "knowledge-management"
+      ]
+    },
+    "cleanProjectName": "UrgentNow",
+    "tagline": "Find the closest urgent care with the shortest wait in seconds",
+    "keywords": [
+      "healthcare",
+      "urgent care",
+      "location",
+      "wait times",
+      "medical"
+    ],
+    "hw1WebsiteUrl": "https://gainswithjacq.lovable.app",
+    "hw1Tagline": "Gains with Jacq — Fitness coaching",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/tiffany_nakamitsu.jpg",
+    "hw1SafeName": "tiffany_nakamitsu"
+  },
+  {
+    "slug": "trevor-rubino",
+    "name": "Trevor Rubino",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://barrelcreekoutpost.lovable.app/",
+    "hw1Tagline": "Barrel Creek Outpost — Outdoor goods",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/trevor_rubino.jpg",
+    "hw1SafeName": "trevor_rubino"
+  },
+  {
+    "slug": "tristan-san-luis",
+    "name": "Tristan San Luis",
+    "section": "B",
+    "projectTitle": "",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": null,
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "hw1WebsiteUrl": "https://seattle815refresh.lovable.app",
+    "hw1Tagline": "Seattle 815 — Local community platform",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/tristan_san_luis.jpg",
+    "hw1SafeName": "tristan_san_luis"
+  },
+  {
+    "slug": "vinayak-malhotra",
+    "name": "Vinayak Malhotra",
+    "section": "A",
+    "projectTitle": "Vinsight - Open source for Agentic AI platform for Financial analysis",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.vinsight.page",
+    "demoRecordingUrl": "https://youtu.be/TykHsF4z8Jc",
+    "technicalReports": [
+      {
+        "filename": "malhotravinayak_4569261_145886655_Technical_Report_Vinsight_Vinayak M.pdf",
+        "displayName": "Technical Report Vinsight Vinayak M",
+        "url": "/docs/reports/vinayak-malhotra_malhotravinayak-4569261-145886655-technical-report-vinsight-.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "malhotra_vinayak4569261_question_38594633_145759954_Resume Tweaker - Opal - Vinayak.pdf",
+        "displayName": "Resume Tweaker - Opal - Vinayak",
+        "url": "/docs/hw2/vinayak-malhotra_malhotra-vinayak4569261-question-38594633-145759954-resume-t.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Resume Tweaker v1",
+      "tagline": "Six-node agent that surgically tailors resumes for ATS optimization while preserving formatting",
+      "techStack": "Google Opal Agent",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [
+        "GitHub",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "job-search",
+        "career",
+        "writing",
+        "recruitment"
+      ]
+    },
+    "cleanProjectName": "Vinsight",
+    "tagline": "Open source agentic AI platform for financial analysis",
+    "keywords": [
+      "finance",
+      "analysis",
+      "open source",
+      "agentic AI",
+      "investment"
+    ],
+    "hw1WebsiteUrl": "https://vijaymartand.in/",
+    "hw1Tagline": "Vijay Malhotra — Vedic Astrology and Vastu consulting",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/vinayak_malhotra.jpg",
+    "hw1SafeName": "vinayak_malhotra",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/vinayak_malhotra.jpg"
+  },
+  {
+    "slug": "vishwa-nethigunta",
+    "name": "Vishwa Nethigunta",
+    "section": "A",
+    "projectTitle": "BABYBITE",
+    "consent": {
+      "hw1_website": false,
+      "hw2_tutorial": false,
+      "technical_report": true,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/16DcOuSNTDt2D9ENgVxS3cFR2779ay308/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "BabyBite",
+    "tagline": "AI-powered baby food and nutrition guidance for new parents",
+    "keywords": [
+      "baby food",
+      "nutrition",
+      "parenting",
+      "health",
+      "infant care"
+    ]
+  },
+  {
+    "slug": "xueying-wang",
+    "name": "Xueying Wang",
+    "section": "A",
+    "projectTitle": "Material Scout",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": false
+    },
+    "liveToolUrl": null,
+    "demoRecordingUrl": "https://drive.google.com/file/d/1CYopFrlh-TqDZPW2NKQ2ngUDY_T1kA13/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Material Scout",
+    "tagline": "AI-powered material discovery and research assistant",
+    "keywords": [
+      "materials science",
+      "research",
+      "discovery",
+      "engineering",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://husky-helper.lovable.app/",
+    "hw1Tagline": "Husky Helper — Guide for UW international students navigating campus life",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/xueying_wang.jpg",
+    "hw1SafeName": "xueying_wang"
+  },
+  {
+    "slug": "yinglin-zhen",
+    "name": "Yinglin Zhen",
+    "section": "B",
+    "projectTitle": "Hiking planner",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://seattle-trail-planner.lovable.app",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1wIl21F_qdGXd2O36EKhPs3Tc4fyQyKlo/view?usp=sharing",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Hiking Planner",
+    "tagline": "AI-powered Seattle trail planning and hiking companion",
+    "keywords": [
+      "hiking",
+      "outdoors",
+      "trails",
+      "Seattle",
+      "nature"
+    ],
+    "hw1WebsiteUrl": "https://puffleup-find-us.lovable.app",
+    "hw1Tagline": "PuffleUp — Creative startup",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/yinglin_zhen.jpg",
+    "hw1SafeName": "yinglin_zhen",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/yinglin_zhen.jpg"
+  },
+  {
+    "slug": "yosup-cho",
+    "name": "Yosup Cho",
+    "section": "A",
+    "projectTitle": "Synapse",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": false,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://synapsestudytool.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1DL5y1RExQbZfyT1lcqut4BNFGNxxSkGo/view?usp=drive_link",
+    "technicalReports": [],
+    "hw2Writeups": [],
+    "cleanProjectName": "Synapse",
+    "tagline": "AI study tool for enhanced learning and knowledge synthesis",
+    "keywords": [
+      "education",
+      "studying",
+      "learning",
+      "knowledge",
+      "AI tool"
+    ],
+    "hw1WebsiteUrl": "https://msis549hw1theindigohouse.lovable.app/",
+    "hw1Tagline": "The Indigo House — Airbnb vacation rental listing",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/yosup_cho.jpg",
+    "hw1SafeName": "yosup_cho",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/yosup_cho.jpg"
+  },
+  {
+    "slug": "yousef-alsadhan",
+    "name": "Yousef AlSadhan",
+    "section": "B",
+    "projectTitle": "Roamly: The AI Powered Trip Planner",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://roamly-travel.lovable.app/",
+    "demoRecordingUrl": "https://youtu.be/JdaFghfQKCE",
+    "technicalReports": [
+      {
+        "filename": "alsadhanyousef_4234404_146037690_AlSadhan, Yousef _ Roamly Technical Report.docx",
+        "displayName": "AlSadhan, Yousef   Roamly Technical Report",
+        "url": "/docs/reports/yousef-alsadhan_alsadhanyousef-4234404-146037690-alsadhan--yousef---roamly-t.docx",
+        "type": "docx"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "alsadhan_yousef4234404_question_38594639_146138907_HW2 | Write Up | LinkedIn Post Automation.pdf",
+        "displayName": "HW2 | Write Up | LinkedIn Post Automation",
+        "url": "/docs/hw2/yousef-alsadhan_alsadhan-yousef4234404-question-38594639-146138907-hw2---wri.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "LinkedIn Post Automation",
+      "tagline": "Four-component skills pack for transforming raw content into LinkedIn-optimized posts",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "OpenAI GPT",
+      "usesMcp": false,
+      "integrations": [
+        "GitHub",
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "marketing",
+        "linkedin",
+        "content-creation",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "Roamly",
+    "tagline": "AI-powered trip planner for personalized travel experiences",
+    "keywords": [
+      "travel",
+      "trip planning",
+      "personalization",
+      "itinerary",
+      "AI"
+    ],
+    "hw1WebsiteUrl": "https://whattheficusthat.lovable.app/",
+    "hw1Tagline": "What The Ficus — Plant shop",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/yousef_alsadhan.jpg",
+    "hw1SafeName": "yousef_alsadhan",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/yousef_alsadhan.jpg"
+  },
+  {
+    "slug": "yuvasri-govindasamy",
+    "name": "Yuvasri Govindasamy",
+    "section": "B",
+    "projectTitle": "Nexus//Sentinel",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": false,
+      "live_tool": true
+    },
+    "liveToolUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+    "demoRecordingUrl": "https://washington.zoom.us/rec/share/y_dZwZnX1Fmt2fKZ5_R5yDy2btSy-SXS7wf7-BnQF7UioJMy47HKtXwtx4-3Sbp0.EOFcXJDtjsaOBplT",
+    "technicalReports": [],
+    "hw2Writeups": [
+      {
+        "filename": "govindasamy_yuvasri4569106_question_38594639_146170320_MSIS549_Trilateral_Consensus_Engine_Enhanced.docx.pdf",
+        "displayName": "MSIS549 Trilateral Consensus Engine Enhanced",
+        "url": "/docs/hw2/yuvasri-govindasamy_govindasamy-yuvasri4569106-question-38594639-146170320-msis5.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Trilateral Consensus Engine",
+      "tagline": "Multi-agent system with three specialized experts and Wikipedia grounding for high-stakes decision support",
+      "techStack": "n8n Workflow",
+      "llmUsed": "GPT-4o, Claude Sonnet, Gemini Flash",
+      "usesMcp": true,
+      "integrations": [],
+      "themeTags": [
+        "decision-support",
+        "research",
+        "fact-checking",
+        "legal"
+      ]
+    },
+    "cleanProjectName": "Nexus Sentinel",
+    "tagline": "AI-powered network monitoring and threat detection system",
+    "keywords": [
+      "cybersecurity",
+      "network",
+      "monitoring",
+      "threat detection",
+      "sentinel"
+    ],
+    "hw1WebsiteUrl": "https://rmtechnotree.lovable.app/",
+    "hw1Tagline": "RM Techno Tree — Technology solutions",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/yuvasri_govindasamy.jpg",
+    "hw1SafeName": "yuvasri_govindasamy"
+  },
+  {
+    "slug": "zachary-schroeder",
+    "name": "Zachary Schroeder",
+    "section": "A",
+    "projectTitle": "TeamForge (Pokemon Team Building Tool)",
+    "consent": {
+      "hw1_website": true,
+      "hw2_tutorial": true,
+      "technical_report": true,
+      "live_tool": true
+    },
+    "liveToolUrl": "https://outeamforge.lovable.app/",
+    "demoRecordingUrl": "https://drive.google.com/file/d/1FWBxMogwH8uI3-RvHrHRyWmARRLc60st/view?usp=sharing",
+    "technicalReports": [
+      {
+        "filename": "schroederzachary_4550320_145866067_MSIS549_Technical_Assignment_FinalDraft.pdf",
+        "displayName": "MSIS549 Technical Assignment FinalDraft",
+        "url": "/docs/reports/zachary-schroeder_schroederzachary-4550320-145866067-msis549-technical-assignm.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Writeups": [
+      {
+        "filename": "schroeder_zachary4550320_question_38594633_145829953_MSIS_HW2_Tutorial_Iterations.pdf",
+        "displayName": "MSIS HW2 Tutorial Iterations",
+        "url": "/docs/hw2/zachary-schroeder_schroeder-zachary4550320-question-38594633-145829953-msis-hw.pdf",
+        "type": "pdf"
+      }
+    ],
+    "hw2Meta": {
+      "agentName": "Career Catalyst",
+      "tagline": "Multi-step skill system that translates graduate assignments into industry-targeted LinkedIn posts",
+      "techStack": "Claude Code Skill",
+      "llmUsed": "Claude",
+      "usesMcp": false,
+      "integrations": [
+        "LinkedIn"
+      ],
+      "themeTags": [
+        "career",
+        "marketing",
+        "linkedin",
+        "writing"
+      ]
+    },
+    "cleanProjectName": "TeamForge",
+    "tagline": "Pokemon team building tool with AI-powered strategy advice",
+    "keywords": [
+      "Pokemon",
+      "gaming",
+      "team building",
+      "strategy",
+      "entertainment"
+    ],
+    "hw1WebsiteUrl": "https://northshore-sweet-shop.lovable.app",
+    "hw1Tagline": "Beth's Fudge and Gifts — Local shop in Grand Marais",
+    "hw1ThumbnailPath": "/screenshots/hw1-websites/zachary_schroeder.jpg",
+    "hw1SafeName": "zachary_schroeder",
+    "liveToolThumbnail": "/screenshots/live-tools-thumbs/zachary_schroeder.jpg"
+  }
+]

@@ -1,0 +1,785 @@
+[
+  {
+    "filename": "alice-eom_eom-alice4577270-question-38594633-145828969-msis-549-hw2--j.pdf",
+    "student_name": "Alice Eom",
+    "agent_name": "Job Unicorn",
+    "tagline": "Automates job search by filtering email alerts, scoring fits, and organizing opportunities into Notion",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "email-management",
+      "productivity"
+    ],
+    "section": "A",
+    "uses_mcp": true,
+    "integrations": [
+      "Gmail",
+      "Notion",
+      "GitHub",
+      "LinkedIn"
+    ],
+    "deployment": [
+      "Vercel"
+    ]
+  },
+  {
+    "filename": "alisha-singh_singh-alisha4571342-question-38594633-145615093-hw2-tutorial.pdf",
+    "student_name": "Alisha Singh",
+    "agent_name": "Agentic Gmail Unsubscribe System",
+    "tagline": "Safely unsubscribes from marketing emails with human-in-the-loop approval and audit logging",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "email-management",
+      "productivity",
+      "security",
+      "automation"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "andy-chen_chen-andy4569108-question-38594639-146156344-msis549-hw2-syn.pdf",
+    "student_name": "Andy Chen",
+    "agent_name": "SyncWise",
+    "tagline": "WhatsApp bot that answers project coordination questions by querying Notion task database",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "project-management",
+      "productivity",
+      "collaboration",
+      "automation"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "Notion",
+      "WhatsApp"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "anushka-chougule_chougule-anushka4364984-question-38594639-146211065-homework.pdf",
+    "student_name": "Anushka Chougule",
+    "agent_name": "AI-Powered Cover Letter Assistant",
+    "tagline": "Generates personalized cover letters in 60 seconds via web research and resume alignment",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Claude Sonnet",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "writing",
+      "productivity"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail",
+      "Tavily"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "ashish-dubey_dubey-ashish4567859-question-38594639-146042797-zto1-tutoria.pdf",
+    "student_name": "Ashish Dubey",
+    "agent_name": "Zto1 (Zero to Production)",
+    "tagline": "Multi-LLM parallel analysis pipeline that creates production-ready ML technical briefings grounded in live research",
+    "tech_stack": "Google Opal Agent",
+    "llm_used": "Gemini Flash, Claude, Kimi K2",
+    "theme_tags": [
+      "coding",
+      "education",
+      "research",
+      "data-analysis"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [
+      "YouTube"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "baige-chen_chen-baige4566814-question-38594633-145733851-biotech-briefi.docx",
+    "student_name": "Baige Chen",
+    "agent_name": "Daily Global Biotech Briefing Agent",
+    "tagline": "Automated daily biotech news pipeline aggregating 8 RSS feeds into a structured email briefing",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "healthcare",
+      "news-aggregation",
+      "email-automation",
+      "research"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "chase-macarthur-blackwell-robertson_blackwell-robertson-chase-macarthur4568901-question-38594639.pdf",
+    "student_name": "Chase Macarthur Blackwell Robertson",
+    "agent_name": "Career Opportunity Intelligence Agent",
+    "tagline": "Multi-agent pipeline evaluating job fit, salary, and skill gaps with negotiation strategy recommendations",
+    "tech_stack": "Google Opal Agent",
+    "llm_used": "Gemini",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "research",
+      "productivity"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "daksha-pareek_pareek-daksha4569574-question-38594633-145818003-hw-2-tutori.pdf",
+    "student_name": "Daksha Pareek",
+    "agent_name": "Investment Research Assistant",
+    "tagline": "Multi-agent system providing institutional-grade stock analysis from 10+ financial APIs with sentiment analysis",
+    "tech_stack": "Custom Python Agent",
+    "llm_used": "GPT-4o-mini, Gemini",
+    "theme_tags": [
+      "finance",
+      "data-analysis",
+      "research",
+      "productivity"
+    ],
+    "section": "A",
+    "uses_mcp": true,
+    "integrations": [
+      "Reddit"
+    ],
+    "deployment": [
+      "React"
+    ]
+  },
+  {
+    "filename": "dan-blevins_blevins-dan4570578-question-38594633-145709149-readme.pdf",
+    "student_name": "Dan Blevins",
+    "agent_name": "Production Readiness Reviewer",
+    "tagline": "Security and production audit skill for GitHub and Lovable projects using MCP tools",
+    "tech_stack": "Gemini CLI Skill",
+    "llm_used": "Gemini",
+    "theme_tags": [
+      "coding",
+      "security",
+      "compliance",
+      "project-management"
+    ],
+    "section": "A",
+    "uses_mcp": true,
+    "integrations": [
+      "Supabase",
+      "GitHub"
+    ],
+    "deployment": [
+      "Lovable",
+      "React"
+    ]
+  },
+  {
+    "filename": "eddie-hurtado_hurtado-eddie4565913-question-38594633-145828742-ehurtado--t.pdf",
+    "student_name": "Eddie Hurtado",
+    "agent_name": "Job Application Agent",
+    "tagline": "Four-skill pack generating tailored resume bullets and compliant cover letters with explicit gap handling",
+    "tech_stack": "OpenAI Codex CLI",
+    "llm_used": "OpenAI Codex",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "writing",
+      "productivity"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "farooq-ahmed_ahmed-farooq4578655-question-38594633-145767886-workplace-mi.pdf",
+    "student_name": "Farooq Ahmed",
+    "agent_name": "Workplace Misconduct Evaluation Agent",
+    "tagline": "Modular skills pack for structured, auditable misconduct case analysis with deterministic severity scoring",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "compliance",
+      "legal",
+      "research",
+      "project-management"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "flala-zhang_zhang-flala4553347-question-38594633-145722166--is549-hw2-fl.pdf",
+    "student_name": "Flala Zhang",
+    "agent_name": "MuMu Atlas Builder",
+    "tagline": "Data enrichment pipeline that fills missing museum artwork and artist metadata from official APIs",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "data-analysis",
+      "research",
+      "productivity",
+      "automation"
+    ],
+    "section": "A",
+    "uses_mcp": true,
+    "integrations": [
+      "GitHub"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "graeme-ampeire_ampeire-graeme4572219-question-38594639-146039515-agentic-ai.pdf",
+    "student_name": "Graeme Ampeire",
+    "agent_name": "SAP S/4HANA Implementation Scoping Agent",
+    "tagline": "Skills pack for SAP discovery and scoping that encodes enterprise architecture patterns into structured proposals",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "project-management",
+      "compliance",
+      "research",
+      "coding"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [
+      "GitHub"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "hannah-renee-hoffmaster_hoffmaster-hannah-renee4175720-question-38594633-145719582-g.pdf",
+    "student_name": "Hannah Renee Hoffmaster",
+    "agent_name": "GiveWiZe AI Agent Pipeline",
+    "tagline": "Three Claude agents for nonprofit profile enrichment, quality review, and personalized donor outreach",
+    "tech_stack": "Supabase Edge Functions",
+    "llm_used": "Claude Sonnet",
+    "theme_tags": [
+      "nonprofit",
+      "data-analysis",
+      "email-management",
+      "automation"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "Supabase"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "james-kaminju_kaminju-james4477980-question-38594633-145826080-james-kamin.pdf",
+    "student_name": "James Kaminju",
+    "agent_name": "Grant Application Writer Pro",
+    "tagline": "Four-skill agentic workflow automating grant proposals from opportunity discovery through final submission",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "writing",
+      "nonprofit",
+      "productivity",
+      "research"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "jiayi-liu_liu-jiayi4563008-question-38594639-145869904-tutorial-write-.pdf",
+    "student_name": "Jiayi Liu",
+    "agent_name": "Travel Planning Agentic AI System",
+    "tagline": "Three-skill workflow for personalized trip planning with real-time verification and budget optimization",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude Sonnet",
+    "theme_tags": [
+      "travel",
+      "productivity",
+      "research",
+      "education"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "jingying-deng_deng-jingying4244497-question-38594639-146018049-hw2-tutoria.pdf",
+    "student_name": "Jingying Deng",
+    "agent_name": "BD Outreach Agent",
+    "tagline": "Agentic workflow for structured business development outreach with anti-hallucination guardrails",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "email-management",
+      "productivity",
+      "marketing",
+      "research"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "GitHub"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "joel-bailin_bailin-joel4105444-question-38594633-145711131-tutorial-writ.pdf",
+    "student_name": "Joel Bailin",
+    "agent_name": "AI Sales & Demo Prep Agent",
+    "tagline": "Agentic workflow to automate sales pitch preparation, audience analysis, and follow-up content creation",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "marketing",
+      "productivity",
+      "email-management",
+      "writing"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "lj-reiter_reiter-lj4021384-question-38594633-145749149-tutorial-write-.pdf",
+    "student_name": "LJ Reiter",
+    "agent_name": "Infosec Job Search Skills Pack",
+    "tagline": "Modular skills workflow for cybersecurity job hunting with resume tailoring and cover letter generation",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "productivity",
+      "writing"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "mario-ge_ge-mario4125940-question-38594633-145887692-hw2-tutorial-hou.pdf",
+    "student_name": "Mario Ge",
+    "agent_name": "N8N Job Searcher 696",
+    "tagline": "Automated job discovery and evaluation workflow with AI-based seniority validation and resume matching",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Gemini",
+    "theme_tags": [
+      "job-search",
+      "productivity",
+      "data-analysis"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "Discord",
+      "GitHub",
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "minseok-choi_choi-minseok3652456-question-38594633-145726322-agentic-flow.pdf",
+    "student_name": "Minseok Choi",
+    "agent_name": "Agentic ETL - Scraped HTML to Budgeted Shopping",
+    "tagline": "n8n workflow automating web scraping, data parsing, and budget-optimized shopping combinations",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Gemini Flash",
+    "theme_tags": [
+      "data-analysis",
+      "finance",
+      "productivity",
+      "coding"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "GitHub"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "mubina-raza_raza-mubina4567824-question-38594633-145737939-tutorial-reac.pdf",
+    "student_name": "Mubina Raza",
+    "agent_name": "Reach by the Three Cs",
+    "tagline": "Contextual engagement system helping founders enter relevant online conversations and build community credibility",
+    "tech_stack": "Custom Agent",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "marketing",
+      "community-building",
+      "research",
+      "writing"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "LinkedIn",
+      "Reddit"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "osman-mahmud_mahmud-osman3797630-question-38594633-145744451-research-and.pdf",
+    "student_name": "Osman Mahmud",
+    "agent_name": "Daily Cybersecurity Digest Agent",
+    "tagline": "n8n workflow automating security news aggregation, deduplication, summarization, and weekly reporting",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "security",
+      "email-management",
+      "productivity",
+      "data-analysis"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "RSS Feeds"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "parul-sachdev_sachdev-parul4567962-question-38594633-145704294-grading-age.pdf",
+    "student_name": "Parul Sachdev",
+    "agent_name": "Grading Agent",
+    "tagline": "Agentic workflow automating open-ended response grading with rubric parsing, scoring, and instructor flagging",
+    "tech_stack": "Custom Python Agent",
+    "llm_used": "SentenceTransformers",
+    "theme_tags": [
+      "education",
+      "productivity",
+      "data-analysis",
+      "research"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": [
+      "Streamlit"
+    ]
+  },
+  {
+    "filename": "prajakta-kurulkar_kurulkar-prajakta4564084-question-38594633-145715302-clearai.pdf",
+    "student_name": "Prajakta Kurulkar",
+    "agent_name": "ClearAid",
+    "tagline": "AI-guided benefits discovery and application navigation for government and community services",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "education",
+      "healthcare",
+      "research",
+      "productivity"
+    ],
+    "section": "A",
+    "uses_mcp": true,
+    "integrations": [],
+    "deployment": [
+      "Lovable"
+    ]
+  },
+  {
+    "filename": "priyanka-patil_patil-priyanka4521493-question-38594639-146193220-jobapplica.pdf",
+    "student_name": "Priyanka Patil",
+    "agent_name": "Resume Tailoring & Job Fit Skills Pack",
+    "tagline": "Four-skill workflow for intelligent job fit scoring, resume tailoring, cover letter generation, and company research",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "productivity",
+      "writing"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "rithvik-ravi_ravi-rithvik3717637-question-38594639-146031819-fpl-skills-t.pdf",
+    "student_name": "Rithvik Ravi",
+    "agent_name": "FPL Weekly Decision Agent",
+    "tagline": "Agentic AI skills pack for Fantasy Premier League team optimization and weekly decision-making",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "OpenAI GPT, Claude",
+    "theme_tags": [
+      "sports",
+      "decision-support",
+      "productivity",
+      "gaming"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "GitHub"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "rob-coslick_coslick-rob4553345-question-38594639-146220503-hw2-msis549.pdf",
+    "student_name": "Rob Coslick",
+    "agent_name": "Deal Scout",
+    "tagline": "Automated daily deal monitoring and email digest delivery for product price tracking",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Claude Sonnet",
+    "theme_tags": [
+      "shopping",
+      "e-commerce",
+      "price-monitoring",
+      "email-automation"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "shin-tran_tran-shin3131827-question-38594639-145701871-assignment-2-tu.pdf",
+    "student_name": "Shin Tran",
+    "agent_name": "Daily Market News Aggregation",
+    "tagline": "Automated daily market news aggregation from RSS feeds with AI-powered email newsletter",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "OpenAI GPT, Gemini",
+    "theme_tags": [
+      "finance",
+      "news-aggregation",
+      "email-automation",
+      "market-research"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail",
+      "RSS Feeds"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "shraddha-mahangare_mahangare-shraddha4570539-question-38594639-146055329-msis54.pdf",
+    "student_name": "Shraddha Mahangare",
+    "agent_name": "Data Quality Pipeline",
+    "tagline": "Three-skill Claude system for automated data quality inspection, cleaning, and reporting",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "OpenAI GPT, Claude",
+    "theme_tags": [
+      "data-analysis",
+      "data-quality",
+      "productivity",
+      "compliance"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "sraddha-chakraborty_chakraborty-sraddha4181377-question-38594633-145814021-autom.pdf",
+    "student_name": "Sraddha Chakraborty",
+    "agent_name": "LinkedIn Job Discovery Agent",
+    "tagline": "Automated daily job posting scraper and scorer with deduplication and email summaries",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "job-search",
+      "recruitment",
+      "career",
+      "productivity"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail",
+      "RSS Feeds",
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "taashi-manyanga_manyanga-taashi4593772-question-38594639-146132026-tutorial-.pdf",
+    "student_name": "Taashi Manyanga",
+    "agent_name": "LinkedIn Thought Leadership Agent",
+    "tagline": "Nine-skill system for generating authentic LinkedIn post series with MCP publishing",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude Opus",
+    "theme_tags": [
+      "marketing",
+      "linkedin",
+      "content-creation",
+      "writing"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [
+      "GitHub",
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "taliah-farrukh_farrukh-taliah4560774-question-38594639-146226898-hw2-tutori.pdf",
+    "student_name": "Taliah Farrukh",
+    "agent_name": "Strategic Job Outreach Agent",
+    "tagline": "Four-skill system for crafting personalized job application emails with SQLite tracking",
+    "tech_stack": "OpenAI Codex CLI",
+    "llm_used": "OpenAI Codex",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "email-management",
+      "writing"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "tanima-shrivastava_shrivastava-tanima4569616-question-38594633-145877482-custom.pdf",
+    "student_name": "Tanima Shrivastava",
+    "agent_name": "CustomHelp",
+    "tagline": "Hybrid ML-agentic system for customs valuations using YOLO detection and LangGraph research",
+    "tech_stack": "LangGraph Agent",
+    "llm_used": "GPT-4o, Claude",
+    "theme_tags": [
+      "compliance",
+      "security",
+      "computer-vision",
+      "research"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [],
+    "deployment": [
+      "Lovable"
+    ]
+  },
+  {
+    "filename": "tiffany-nakamitsu_nakamitsu-tiffany3572617-question-38594639-146067547-tutoria.pdf",
+    "student_name": "Tiffany Nakamitsu",
+    "agent_name": "Email Triage Personal Assistant",
+    "tagline": "Intelligent email routing and categorization system using LLM semantic analysis and Gmail labels",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "email-management",
+      "productivity",
+      "task-automation",
+      "knowledge-management"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "Gmail"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "vinayak-malhotra_malhotra-vinayak4569261-question-38594633-145759954-resume-t.pdf",
+    "student_name": "Vinayak Malhotra",
+    "agent_name": "Resume Tweaker v1",
+    "tagline": "Six-node agent that surgically tailors resumes for ATS optimization while preserving formatting",
+    "tech_stack": "Google Opal Agent",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "job-search",
+      "career",
+      "writing",
+      "recruitment"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "GitHub",
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "yousef-alsadhan_alsadhan-yousef4234404-question-38594639-146138907-hw2---wri.pdf",
+    "student_name": "Yousef AlSadhan",
+    "agent_name": "LinkedIn Post Automation",
+    "tagline": "Four-component skills pack for transforming raw content into LinkedIn-optimized posts",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "OpenAI GPT",
+    "theme_tags": [
+      "marketing",
+      "linkedin",
+      "content-creation",
+      "writing"
+    ],
+    "section": "B",
+    "uses_mcp": false,
+    "integrations": [
+      "GitHub",
+      "LinkedIn"
+    ],
+    "deployment": []
+  },
+  {
+    "filename": "yuvasri-govindasamy_govindasamy-yuvasri4569106-question-38594639-146170320-msis5.pdf",
+    "student_name": "Yuvasri Govindasamy",
+    "agent_name": "Trilateral Consensus Engine",
+    "tagline": "Multi-agent system with three specialized experts and Wikipedia grounding for high-stakes decision support",
+    "tech_stack": "n8n Workflow",
+    "llm_used": "GPT-4o, Claude Sonnet, Gemini Flash",
+    "theme_tags": [
+      "decision-support",
+      "research",
+      "fact-checking",
+      "legal"
+    ],
+    "section": "B",
+    "uses_mcp": true,
+    "integrations": [],
+    "deployment": []
+  },
+  {
+    "filename": "zachary-schroeder_schroeder-zachary4550320-question-38594633-145829953-msis-hw.pdf",
+    "student_name": "Zachary Schroeder",
+    "agent_name": "Career Catalyst",
+    "tagline": "Multi-step skill system that translates graduate assignments into industry-targeted LinkedIn posts",
+    "tech_stack": "Claude Code Skill",
+    "llm_used": "Claude",
+    "theme_tags": [
+      "career",
+      "marketing",
+      "linkedin",
+      "writing"
+    ],
+    "section": "A",
+    "uses_mcp": false,
+    "integrations": [
+      "LinkedIn"
+    ],
+    "deployment": []
+  }
+]
